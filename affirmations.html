@@ -761,7 +761,7 @@ if (location.hostname === 'innerdivine.aatmikjoy.me') {
 <script id="affirmation-reader-script">
 (function () {
   'use strict';
-  const preferenceKey = 'innerDivineAffirmationViewV1';
+  const preferenceKey = 'innerDivineAffirmationViewV2';
   const readers = [];
   // Restore the earlier Inner Divine emphasis phrases, adjusted only to match the current titles and spelling.
   const emphasis = {
@@ -879,11 +879,11 @@ if (location.hostname === 'innerdivine.aatmikjoy.me') {
       "worthy simply because I exist"
     ]
   };
-  let view = 'panel';
+  let view = 'cards';
   try {
     const saved = localStorage.getItem(preferenceKey);
     if (saved === 'cards' || saved === 'panel') view = saved;
-  } catch (_) { /* Use the Panel view if preferences are unavailable. */ }
+  } catch (_) { /* Use the Cards view if preferences are unavailable. */ }
 
   function element(tag, className, text) {
     const node = document.createElement(tag);
