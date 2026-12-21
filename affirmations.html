@@ -509,22 +509,24 @@ body .site-nav .brand{margin-right:auto;border:0}
 .affirmation-view-options button[aria-pressed="true"]{background:#76536d;border-color:#76536d;color:#fff}
 .affirmation-view-options button:not([aria-pressed="true"]):hover{background:#f6eaf0}
 .affirmation-view-options button:focus-visible,.affirmation-reader-rail button:focus-visible,.affirmation-reader-select select:focus-visible{outline:2px solid #a77b30;outline-offset:2px}
-.affirmation-reader{display:grid;grid-template-columns:minmax(230px,28%) minmax(0,1fr);align-items:start;gap:20px}
-.affirmation-reader-rail{display:flex;flex-direction:column;gap:8px;max-height:clamp(320px,65vh,550px);overflow:auto;overscroll-behavior:contain;background:#fffaf5;border:1px solid #e5d4cf;border-radius:16px;padding:12px;min-width:0}
-.affirmation-reader-rail button{appearance:none;display:block;width:100%;min-height:48px;flex-shrink:0;padding:12px 14px;border:1px solid #e6d5d0;border-radius:10px;background:#fffdf9;color:#60445b;text-align:left;font:500 1.06rem/1.4 Georgia,"Times New Roman",serif;overflow-wrap:anywhere;cursor:pointer}
+.affirmation-reader{display:grid;grid-template-columns:minmax(230px,24%) minmax(0,1fr);align-items:start;gap:clamp(16px,1.7vw,26px)}
+.affirmation-reader-rail{display:flex;flex-direction:column;gap:5px;max-height:clamp(320px,65vh,550px);overflow:auto;overscroll-behavior:contain;background:linear-gradient(155deg,#fffaf5,#f8efec);border:1px solid #e2d0d5;border-radius:18px;padding:13px;min-width:0}
+.affirmation-reader-rail button{appearance:none;display:block;width:100%;min-height:48px;flex-shrink:0;padding:13px 15px;border:1px solid #dfcdd5;border-radius:10px;background:#fffaf5;color:#60445b;text-align:left;font:500 1.06rem/1.4 Georgia,"Times New Roman",serif;overflow-wrap:anywhere;cursor:pointer}
 .affirmation-reader-rail button[aria-pressed="true"]{background:#f2e3ed;border-color:#bba0b2;box-shadow:inset 3px 0 #9b7290;color:#51334f;font-weight:700}
 .affirmation-reader-rail button:not([aria-pressed="true"]):hover{background:#fbf0f5}
-.affirmation-reader-details{box-sizing:border-box;min-width:0;min-height:300px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:23px;padding:clamp(24px,4vw,51px);border:1px solid #e3d2c6;border-top:3px solid #c39b57;border-radius:19px;background:#fffaf5;text-align:center;box-shadow:0 5px 16px rgba(85,60,76,.045)}
-.affirmation-reader .affirmation-reader-details h3{margin:0;color:#5d4056;font:italic 600 clamp(1.6rem,2.6vw,2.2rem)/1.3 Georgia,"Times New Roman",serif;overflow-wrap:anywhere}
-.affirmation-reader .affirmation-reader-details p{max-width:840px;margin:0;color:#51394f;font:400 clamp(1.2rem,1.85vw,1.5rem)/1.8 Georgia,"Times New Roman",serif;overflow-wrap:anywhere}
+.affirmation-reader-details{box-sizing:border-box;min-width:0;min-height:325px;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:18px;padding:clamp(20px,2.8vw,40px);border:1px solid #dfcdd5;border-top:4px solid #af8b9f;border-radius:20px;background:#fffaf5;text-align:center;box-shadow:0 5px 16px rgba(85,60,76,.045)}
+.affirmation-reader-details .affirmation-reader-om{display:block;color:#ad4834;font:400 clamp(2.1rem,3vw,2.6rem)/1.15 "Noto Sans Devanagari",Georgia,serif;text-align:center;margin:0}
+.affirmation-reader-details .affirmation-reader-emphasis{display:inline;color:#8f6527;background:#f6edda;text-decoration:underline;text-decoration-color:#b28a45;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-skip-ink:auto;font:inherit}
+.affirmation-reader .affirmation-reader-details h3{margin:0;color:#5d4056;font:italic 500 clamp(1.65rem,2.65vw,2.25rem)/1.3 Georgia,"Times New Roman",serif;overflow-wrap:anywhere}
+.affirmation-reader .affirmation-reader-details p{box-sizing:border-box;width:100%;max-width:1000px;margin:0;padding:clamp(24px,3vw,45px) clamp(18px,3.3vw,48px);border:1px solid #e4d2c2;border-top:4px solid #c69b51;border-radius:19px;background:#fcf8f0;color:#51394f;font:400 clamp(1.25rem,1.9vw,1.6rem)/1.8 Georgia,"Times New Roman",serif;overflow-wrap:anywhere}
 .affirmation-reader-select{display:none}
 @media(max-width:720px){
  .affirmation-reader{grid-template-columns:minmax(0,1fr);gap:14px}
  .affirmation-reader-rail{display:none}
  .affirmation-reader-select{display:block;color:#684a64;font:600 1rem/1.4 Georgia,"Times New Roman",serif}
  .affirmation-reader-select select{box-sizing:border-box;display:block;width:100%;margin:6px 0 0;min-height:48px;padding:10px 36px 10px 12px;border:1px solid #bba0b2;border-radius:10px;background:#fffaf5;color:#51394f;font:500 1.04rem/1.45 Georgia,"Times New Roman",serif}
- .affirmation-reader-details{min-height:0;padding:26px 19px;gap:18px}
- .affirmation-reader .affirmation-reader-details p{font-size:1.18rem;line-height:1.75}
+ .affirmation-reader-details{min-height:0;padding:22px 15px;gap:14px}
+ .affirmation-reader .affirmation-reader-details p{padding:23px 16px;font-size:1.18rem;line-height:1.75;border-radius:14px}
  .affirmation-view-toolbar{gap:8px}
  .affirmation-view-options button{padding:8px 12px}
 }
@@ -761,6 +763,122 @@ if (location.hostname === 'innerdivine.aatmikjoy.me') {
   'use strict';
   const preferenceKey = 'innerDivineAffirmationViewV1';
   const readers = [];
+  // Restore the earlier Inner Divine emphasis phrases, adjusted only to match the current titles and spelling.
+  const emphasis = {
+    "Divine Alignment": [
+      "divine grace",
+      "conscious awareness",
+      "highest spiritual purpose"
+    ],
+    "An Instrument of Love": [
+      "instrument of your love and grace",
+      "kind, caring, and loving souls"
+    ],
+    "A Channel of Grace": [
+      "your channel",
+      "your love and blessings"
+    ],
+    "Healthy Body, Loving Mind": [
+      "healthy resilient body",
+      "pure loving mind",
+      "we are all connected",
+      "divinity and serenity"
+    ],
+    "Pure Thoughts, Sweet Words, Selfless Deeds": [
+      "pure and loving",
+      "sweet, polite and respectful",
+      "selfless and noble"
+    ],
+    "Love, Dignity & Respect": [
+      "love, dignity, and respect"
+    ],
+    "Radiating Love & Blessings": [
+      "radiate love and blessings"
+    ],
+    "Connected to the Divine": [
+      "pure, loving, calm, peaceful, powerful soul",
+      "always connected to the divine"
+    ],
+    "Surrounded by Loving Souls": [
+      "kind, caring, and loving souls"
+    ],
+    "Inner Connection & Serenity": [
+      "connected with my inner self",
+      "serenity and divinity"
+    ],
+    "Healthy Relationships": [
+      "physically and mentally healthy",
+      "mutually loving and respectful"
+    ],
+    "Radiating Love": [
+      "radiate love and blessings"
+    ],
+    "Recognizing Virtues & Joy": [
+      "recognize the virtues",
+      "share with them",
+      "very joyful"
+    ],
+    "Joy Through Connection": [
+      "Connecting with people",
+      "learning something from each other",
+      "enhances my happiness"
+    ],
+    "Healthy Body, Creative Mind": [
+      "healthy resilient human body",
+      "constructive creative loving mind"
+    ],
+    "Restful Sleep": [
+      "restful, rejuvenating sleep",
+      "well rested, calm, and vibrant",
+      "magnificent creation"
+    ],
+    "I honor my journey.": [
+      "every experience, every struggle, every sacrifice, and every blessing",
+      "embrace my journey with gratitude",
+      "without judgment or regret"
+    ],
+    "I honor the divine within me.": [
+      "expression of universal consciousness",
+      "sacred presence within myself"
+    ],
+    "I honor the healer within me.": [
+      "healing and well-being of others",
+      "my own body, mind, and soul",
+      "compassion, nourishment, and care"
+    ],
+    "I honor my imperfections.": [
+      "permission to be human",
+      "continue learning",
+      "at peace with myself"
+    ],
+    "I honor my inner silence.": [
+      "sacred space within me",
+      "rest in that silence"
+    ],
+    "I honor my Dharma.": [
+      "opportunity to serve",
+      "sincerity and dedication",
+      "without becoming attached"
+    ],
+    "I honor my boundaries.": [
+      "compassionate without carrying everyone's burdens",
+      "without abandoning myself",
+      "rest, rejuvenate, and simply be"
+    ],
+    "I honor the wisdom of my soul.": [
+      "deeper intelligence that guides my journey",
+      "not everything needs to be controlled"
+    ],
+    "I honor my evolution.": [
+      "release the need",
+      "new dimensions of myself",
+      "openness, courage, and curiosity"
+    ],
+    "I honor my existence beyond my accomplishments.": [
+      "My worth is not determined",
+      "worthy simply because I exist"
+    ]
+  };
   let view = 'panel';
   try {
     const saved = localStorage.getItem(preferenceKey);
@@ -772,6 +890,24 @@ if (location.hostname === 'innerdivine.aatmikjoy.me') {
     if (className) node.className = className;
     if (text !== undefined) node.textContent = text;
     return node;
+  }
+
+  function renderWords(host, entry) {
+    const words = entry.body;
+    const lower = words.toLowerCase();
+    const ranges = (emphasis[entry.title] || []).map(phrase => {
+      const start = lower.indexOf(phrase.toLowerCase());
+      return { start, end: start + phrase.length };
+    }).filter(range => range.start >= 0).sort((a, b) => a.start - b.start);
+    host.replaceChildren();
+    let cursor = 0;
+    for (const range of ranges) {
+      if (range.start < cursor) continue;
+      host.append(document.createTextNode(words.slice(cursor, range.start)));
+      host.append(element('span', 'affirmation-reader-emphasis', words.slice(range.start, range.end)));
+      cursor = range.end;
+    }
+    host.append(document.createTextNode(words.slice(cursor)));
   }
 
   function setView(next) {
@@ -825,7 +961,9 @@ if (location.hostname === 'innerdivine.aatmikjoy.me') {
     const body = element('p');
     detail.setAttribute('aria-labelledby', key + 'ReadingTitle');
     title.id = key + 'ReadingTitle';
-    detail.append(title, body);
+    const om = element('div', 'affirmation-reader-om', 'ॐ');
+    om.setAttribute('aria-hidden', 'true');
+    detail.append(om, title, body);
     reader.append(rail, selector, detail);
 
     let index = 0;
@@ -844,7 +982,7 @@ if (location.hostname === 'innerdivine.aatmikjoy.me') {
       if (!Number.isInteger(next) || next < 0 || next >= entries.length) return;
       index = next;
       title.textContent = entries[index].title;
-      body.textContent = entries[index].body;
+      renderWords(body, entries[index]);
       select.value = String(index);
       buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
     }
