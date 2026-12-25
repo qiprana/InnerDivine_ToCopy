@@ -32,7 +32,6 @@
   const CUSTOM_PLAYABLE = DATA.affirmations.custom.filter(a => a.kind === 'affirmation');
   const SELF_PLAYABLE = (DATA.affirmations.self || []).filter(a => a.kind === 'affirmation');
   const PERSONALIZED_PLAYABLE = (DATA.affirmations.personalized || []).filter(a => a.kind === 'affirmation');
-  const SANKALPA = DATA.sankalpa || [];
   const TANBURI = (DATA.ambiences && DATA.ambiences[0]) || null;
 
   function escapeHtml(s) {
@@ -455,7 +454,6 @@
   const statementsEyebrow = document.getElementById('statementsEyebrow');
   const statementsHeading = document.getElementById('statementsHeading');
   const statementsList = document.getElementById('statementsList');
-  const sankalpaSlot = document.getElementById('sankalpaSlot');
   const playAllListBtn = document.getElementById('playAllListBtn');
   const settingsDrawer = document.getElementById('settingsDrawer');
   const drawerBackdrop = document.getElementById('drawerBackdrop');
@@ -541,29 +539,6 @@
     return list[currentIdx() % list.length];
   }
 
-  function renderSankalpa() {
-    if (!sankalpaSlot) return;
-    if (listTab !== 'self' || !SANKALPA.length) {
-      sankalpaSlot.hidden = true;
-      sankalpaSlot.innerHTML = '';
-      return;
-    }
-    const map = new Map(SANKALPA.map(s => [s.key, s.content]));
-    const parts = [];
-    parts.push(`<h3 id="self-sankalpa-heading">${escapeHtml(map.get('heading') || 'My daily Sankalpa')}</h3>`);
-    for (const k of ['stanza1', 'stanza2', 'stanza3', 'stanza4']) {
-      if (map.has(k)) parts.push(`<p>${escapeHtml(map.get(k))}</p>`);
-    }
-    if (map.has('mantra_sa') || map.has('mantra_en')) {
-      parts.push(`<p class="sankalpa-mantra"><span lang="sa-Deva">${escapeHtml(map.get('mantra_sa') || '')}</span>${escapeHtml(map.get('mantra_en') || '')}</p>`);
-    }
-    for (const k of ['stanza5', 'stanza6', 'closing']) {
-      if (map.has(k)) parts.push(`<p>${escapeHtml(map.get(k))}</p>`);
-    }
-    sankalpaSlot.innerHTML = `<section class="sankalpa-card" aria-labelledby="self-sankalpa-heading">${parts.join('')}</section>`;
-    sankalpaSlot.hidden = false;
-  }
-
   function renderStatementsList() {
     const meta = COLLECTION_META[listTab] || COLLECTION_META.core;
     const items = listFor(listTab);
@@ -607,8 +582,6 @@
         beginPractice();
       });
     });
-
-    renderSankalpa();
   }
 
   function updateUI(withFade) {
