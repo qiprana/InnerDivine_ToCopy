@@ -469,6 +469,8 @@
 
   const COLLECTION_META = {
     core: {
+      contributor: 'Surinder Batra',
+      contributorHref: 'about.html#preamble',
       label: 'Core',
       heading: 'Core Affirmations',
       subtitle: 'Connecting with the Divine around us',
@@ -478,6 +480,8 @@
       playAllLabel: 'Play All 7'
     },
     custom: {
+      contributor: 'Surinder Batra',
+      contributorHref: 'about.html#preamble',
       label: 'Custom',
       heading: 'Custom Affirmations',
       subtitle: 'Nurturing everyday life',
@@ -487,6 +491,8 @@
       playAllLabel: 'Play All 10'
     },
     self: {
+      contributor: 'Dr. Jayarajan',
+      contributorHref: 'about.html#dr-jayarajan',
       label: 'Self',
       heading: 'Self-Affirmations',
       subtitle: 'I am the true reflection of the divine and I honor the divine within me',
@@ -496,6 +502,8 @@
       playAllLabel: 'Play All 10'
     },
     personalized: {
+      contributor: 'Surinder Batra',
+      contributorHref: 'about.html#preamble',
       label: 'Personalized',
       heading: 'Personalized Affirmations',
       subtitle: 'For yourself and your loved ones',
@@ -539,6 +547,14 @@
     return list[currentIdx() % list.length];
   }
 
+  function renderContributor(id, meta) {
+    const link = document.querySelector('#' + id + ' a');
+    if (link) {
+      link.textContent = meta.contributor;
+      link.setAttribute('href', meta.contributorHref);
+    }
+  }
+
   function renderStatementsList() {
     const meta = COLLECTION_META[listTab] || COLLECTION_META.core;
     const items = listFor(listTab);
@@ -546,6 +562,7 @@
 
     statementsEyebrow.textContent = meta.kicker;
     statementsHeading.textContent = meta.listHeading;
+    renderContributor('statementsContributor', meta);
     playAllListBtn.textContent = meta.playAllLabel;
 
     document.querySelectorAll('[data-list-tab]').forEach(b => {
@@ -591,6 +608,7 @@
 
     if (practiceHeading) practiceHeading.textContent = meta.heading;
     if (practiceSubtitle) practiceSubtitle.textContent = meta.subtitle;
+    renderContributor('practiceContributor', meta);
 
     const applyStatement = () => {
       const hasLoved = Boolean(item.lovedOnesText);

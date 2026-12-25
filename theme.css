@@ -1121,3 +1121,27 @@ main {
     transition: none !important;
   }
 }
+
+/* Attribution for each affirmation collection. */
+.collection-credit {
+  margin: 0;
+  color: var(--ink-secondary);
+  font: italic 400 0.94rem/1.5 var(--font-heading);
+}
+.collection-credit a {
+  color: var(--plum-deep);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.document-boundary > .document-invitation { margin-bottom: 8px; }
+.document-boundary > .collection-credit {
+  text-align: center;
+  margin: 0 0 20px;
+}
+.section-head .collection-credit { margin-top: 5px; }
+.home-option p.collection-credit {
+  flex: 0 0 auto;
+  margin: 0 0 6px;
+  font: italic 400 0.94rem/1.5 var(--font-heading);
+}
