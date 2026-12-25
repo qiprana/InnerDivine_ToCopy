@@ -1,1028 +1,130 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Inner Divine affirmations for gratitude, awareness, inner connection, and daily practice.">
-<title>Daily Practice | Inner Divine</title>
-<link rel="stylesheet" href="styles.css?v=20261123">
-<style>
-:root{--purple:#663f63;--purple-dark:#4a294b;--gold:#cba14d;--cream:#fffaf5}
-body{background:linear-gradient(180deg,#fff9f6,#f5ebe8);line-height:1.55}
-.site-nav{position:sticky;top:0;z-index:40;background:rgba(255,250,247,.97);border-bottom:1px solid #e8d8ce;gap:5px;justify-content:flex-end;padding:10px max(20px,calc((100vw - 1390px)/2))}
-.site-nav a{background:transparent;border:0;color:#432a43;padding:10px 12px;font-size:.77rem}
-.site-nav a.active{background:linear-gradient(135deg,#ffe1a0,#d9ac50);color:#402b21;border-color:transparent}
-.brand{margin-right:auto;text-align:left;display:flex;align-items:center;gap:12px;font-size:1rem;color:var(--purple-dark);text-decoration:none;line-height:1.1;letter-spacing:.08em}
-.brand-mark{font-size:2rem;color:#b78c3b}
-.brand small{display:block;font-style:italic;font-weight:400;font-size:.8rem;letter-spacing:0;color:#ae7b32;margin-top:4px}
-.hero{background:linear-gradient(90deg,rgba(255,246,245,.35),rgba(255,240,229,.45)),linear-gradient(150deg,#e5b6bd 0%,#fbdfc2 33%,#f9e7de 61%,#cfb0c1 100%);padding:36px 20px 32px;position:relative}
-.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 17% 95%,rgba(253,195,95,.56),transparent 25%),radial-gradient(circle at 88% 93%,rgba(187,119,151,.2),transparent 24%);pointer-events:none}
-.hero>*{position:relative;z-index:1}
-.hero h1{margin:0 auto 5px;font-style:italic;color:#4b2850;font-size:clamp(2.5rem,5vw,4.2rem)}
-.hero .subtitle{color:#482d43;font-style:italic}
-.hero .theme-line{color:#b58330}
-main{max-width:1450px;padding:22px 24px 55px}
-.section{box-shadow:none;background:transparent;border:0;margin:0 0 20px;padding:12px}
-.foundation{display:flex;gap:26px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.foundation h2{font-style:italic;font-size:1.75rem;margin:0}
-.foundation .intro{margin:0;max-width:540px;font-style:italic;font-size:.94rem;line-height:1.4}
-.foundation .journey-actions{margin:0}
-.foundation .journey-actions a{padding:11px 20px}
-.primary-btn{background:linear-gradient(140deg,#8b5785,#67375f);border:1px solid #784a74}
-.secondary-btn{border:1px solid #9b6a91;background:#fff9f6}
-.document-boundary{border:1px solid #e2cfb8;border-radius:24px;padding:20px;background:linear-gradient(125deg,#fff5e9,#fffaf5 45%,#f8efec)}
-.document-om{text-align:center;color:#bf8834;font-size:2rem;line-height:1.1}
-.document-boundary>h2{text-align:center;font-style:italic;margin:0;font-size:clamp(1.8rem,3vw,2.5rem)}
-.document-invitation{text-align:center;margin:0 0 18px;font-style:italic}
-.practice-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(330px,.95fr);gap:16px;align-items:stretch}
-.video-wrap{min-width:0;display:flex;flex-direction:column}
-.video-wrap video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#17141a;border-radius:18px;box-shadow:0 6px 20px #55334a14}
-.video-note{margin:9px 5px;color:#846879;text-align:center;font-size:.84rem}
-.practice-panel{min-width:0;padding:22px 20px;background:linear-gradient(145deg,#fff9fa,#f5e9eb);border:1px solid #e4d0d8;border-radius:19px;color:#4b2e49;display:flex;flex-direction:column;gap:15px}
-.panel-head{display:flex;gap:12px;align-items:center}
-.panel-lotus{font-size:1.8rem;color:#be8c39}
-.panel-head h3{margin:0;color:#522e50;font-style:italic;font-size:1.55rem;line-height:1.1}
-.panel-head p{margin:2px 0 0;font-size:.79rem;font-style:italic;color:#956d8a}
-.action-row{display:grid;grid-template-columns:1.2fr .8fr .9fr;gap:7px}
-.action-row button,.player-choice,.player-mini{font:700 .8rem Arial,sans-serif;min-height:42px;border-radius:50px;border:1px solid #d9c3cb;cursor:pointer;color:#553852;background:#fff8f7}
-.action-row button:first-child{background:linear-gradient(145deg,#8e5b89,#6c3b67);color:white;border-color:#774572}
-.action-row button:disabled{opacity:.45;cursor:default}
-.player-controls{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:12px;font:600 .85rem Arial,sans-serif}
-.player-controls select,.player-controls input{width:100%;accent-color:#7e4a78}
-.player-controls select{background:#fffdfb;border:1px solid #d4bbc6;border-radius:9px;padding:8px;color:#54354e}
-.player-settings{border:1px solid #decdd5;border-radius:15px;padding:13px;background:#fffbfbd9;margin-top:0}
-.player-settings summary{cursor:pointer;font-size:1rem;font-weight:bold;font-style:italic;color:#673f64}
-.player-settings .settings-body{display:grid;gap:14px;margin-top:18px}
-.setting-label{font:.8rem Arial,sans-serif;color:#5b3b55}
-.setting-label span{display:block;margin-bottom:7px;font-weight:bold}
-.inline-options{display:flex;gap:8px;flex-wrap:wrap}
-.player-choice{min-height:34px;padding:5px 14px;font-size:.74rem}
-.player-choice[aria-pressed=true]{background:#f8dda7;color:#4e342f;border-color:#efcd83}
-.slider-line{display:flex;align-items:center;gap:8px}
-.slider-line input{flex:1}
-.player-note{font-size:.76rem;line-height:1.4;color:#866b7e;margin:0}
-.play-status{font:600 .77rem Arial,sans-serif;color:#876e7c;margin:0}
-.core-cards-section h2{font-style:italic}
-.core-cards-section .grid-2{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
-.core-cards-section .card{background:#fffaf4;border:1px solid #ecdacf;padding:18px;min-height:100%}
-.core-cards-section .card:nth-child(4n + 2){background:#fbf0f5}
-.core-cards-section .card:nth-child(4n + 3){background:#f7f5e9}
-.core-cards-section .card h3{font-size:1.04rem;font-style:italic;line-height:1.2}
-.core-cards-section .card p{font-size:.87rem;line-height:1.55}
-@media(max-width:1050px){.practice-layout{grid-template-columns:1fr}.practice-panel{max-width:none}.core-cards-section .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){.site-nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.brand{flex-shrink:0}.site-nav a{white-space:nowrap}.foundation{display:block}.foundation .journey-actions{margin-top:13px}.document-boundary{padding:13px}.practice-panel{padding:17px 12px}.action-row{grid-template-columns:1fr 1fr}.action-row button:first-child{grid-column:1/-1}.core-cards-section .grid-2{grid-template-columns:1fr}.hero{padding:29px 10px}.section{padding:7px}}
-/* Preserve the source HTML player exactly; legacy core playback controls remain hidden for existing script compatibility. */
-.core-overall-section .practice-layout{display:none}
-.experience-embed{width:100%;min-width:0;margin:0 auto}
-.experience-embed iframe{display:block;width:100%;height:min(80vh,850px);min-height:570px;border:0;border-radius:18px;background:#fffaf5}
-@media(max-width:700px){.experience-embed iframe{height:80vh;min-height:530px;border-radius:12px}}
+<html lang="en" data-theme="classic-plum">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Daily Practice | Inner Divine</title>
+  <meta name="description" content="Inner Divine — a daily practice of gratitude affirmations, inner connection, and calm ambient sound.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="canonical" href="https://innerdivine.me/affirmations.html">
+  <link rel="stylesheet" href="theme.css">
+  <script id="inner-divine-data" type="application/json">{"appTitle":"Inner Divine","appSubtitle":"Connecting to My Higher Self","defaultTheme":"classic-plum","themes":[{"id":"classic-plum","label":"Classic Plum & Ivory","description":"Original warm ivory, deep plum, soft rose, and antique gold","isDefault":true}],"ambiences":[{"id":"tanburi","label":"Tanburi","audioPath":"assets/audio/ambience/tanburi.mp3","loopPeriod":41.5,"loopPad":0.25,"isDefault":true}],"affirmations":{"core":[{"id":"OPEN","collection":"core","kind":"opening","num":null,"title":"Opening","text":"I start my day with the following affirmations.","lovedOnesText":null,"audioPath":"assets/audio/voice/OPEN.mp3","duration":4.44,"restAfter":0.4,"words":[{"w":"I","s":0.3,"e":0.42},{"w":"start","s":0.42,"e":0.86},{"w":"my","s":0.86,"e":1.1},{"w":"day","s":1.1,"e":1.46},{"w":"with","s":1.46,"e":2.12},{"w":"the","s":2.12,"e":2.32},{"w":"following","s":2.32,"e":2.78},{"w":"affirmations.","s":2.78,"e":3.84}]},{"id":"A1","collection":"core","kind":"affirmation","num":1,"title":"Divine Alignment","text":"I am grateful to you for the divine grace and conscious awareness that align my daily choices, words and actions with my highest spiritual purpose.","lovedOnesText":null,"audioPath":"assets/audio/voice/A1.mp3","duration":17.56,"restAfter":0.4,"words":[{"w":"I","s":0.3,"e":0.42},{"w":"am","s":0.42,"e":0.6},{"w":"grateful","s":0.6,"e":1.04},{"w":"to","s":1.04,"e":1.32},{"w":"you","s":1.32,"e":1.56},{"w":"for","s":1.56,"e":2.48},{"w":"the","s":2.48,"e":2.68},{"w":"divine","s":2.68,"e":3.06},{"w":"grace","s":3.06,"e":3.52},{"w":"and","s":3.52,"e":4.8},{"w":"conscious","s":4.8,"e":5.4},{"w":"awareness","s":5.4,"e":6.08},{"w":"that","s":6.08,"e":7.54},{"w":"align","s":7.54,"e":8.02},{"w":"my","s":8.02,"e":8.84},{"w":"daily","s":8.84,"e":9.22},{"w":"choices,","s":9.22,"e":9.84},{"w":"words","s":11.12,"e":11.56},{"w":"and","s":11.56,"e":12.72},{"w":"actions","s":12.72,"e":13.18},{"w":"with","s":13.18,"e":14.42},{"w":"my","s":14.42,"e":14.72},{"w":"highest","s":14.72,"e":15.32},{"w":"spiritual","s":15.32,"e":16.36},{"w":"purpose.","s":16.36,"e":16.96}]},{"id":"A2","collection":"core","kind":"affirmation","num":2,"title":"An Instrument of Love","text":"I am grateful to you for making me an instrument of your love and grace to all the kind, caring and loving souls you have surrounded me with.","lovedOnesText":null,"audioPath":"assets/audio/voice/A2.mp3","duration":15.28,"restAfter":0.4,"words":[{"w":"I","s":0.3,"e":0.42},{"w":"am","s":0.42,"e":0.58},{"w":"grateful","s":0.58,"e":1.0},{"w":"to","s":1.0,"e":1.26},{"w":"you","s":1.26,"e":1.52},{"w":"for","s":1.52,"e":2.42},{"w":"making","s":2.42,"e":2.84},{"w":"me","s":2.84,"e":3.14},{"w":"an","s":3.14,"e":3.36},{"w":"instrument","s":3.36,"e":3.82},{"w":"of","s":3.82,"e":5.22},{"w":"your","s":5.22,"e":5.52},{"w":"love","s":5.52,"e":5.88},{"w":"and","s":5.88,"e":6.54},{"w":"grace","s":6.54,"e":6.9},{"w":"to","s":6.9,"e":8.2},{"w":"all","s":8.2,"e":8.58},{"w":"the","s":8.58,"e":9.1},{"w":"kind,","s":9.1,"e":9.58},{"w":"caring","s":10.26,"e":10.58},{"w":"and","s":10.58,"e":11.08},{"w":"loving","s":11.08,"e":11.4},{"w":"souls","s":11.4,"e":11.92},{"w":"you","s":11.92,"e":13.16},{"w":"have","s":13.16,"e":13.48},{"w":"surrounded","s":13.48,"e":14.06},{"w":"me","s":14.06,"e":14.38},{"w":"with.","s":14.38,"e":14.68}]},{"id":"A3","collection":"core","kind":"affirmation","num":3,"title":"A Channel of Grace","text":"I am grateful to you for making me your channel to stream your love and blessings to everyone around me.","lovedOnesText":null,"audioPath":"assets/audio/voice/A3.mp3","duration":16.07,"restAfter":0.4,"words":[{"w":"I","s":0.3,"e":0.57},{"w":"am","s":0.57,"e":0.81},{"w":"grateful","s":0.81,"e":1.29},{"w":"to","s":1.29,"e":1.58},{"w":"you","s":2.21,"e":2.53},{"w":"for","s":3.68,"e":3.83},{"w":"making","s":3.83,"e":5.67},{"w":"me","s":5.67,"e":6.11},{"w":"your","s":7.45,"e":7.75},{"w":"channel","s":7.75,"e":8.25},{"w":"to","s":8.25,"e":9.29},{"w":"stream","s":9.29,"e":9.77},{"w":"your","s":9.77,"e":10.09},{"w":"love","s":10.09,"e":10.47},{"w":"and","s":11.5,"e":11.71},{"w":"blessings","s":11.71,"e":12.27},{"w":"to","s":12.27,"e":13.57},{"w":"everyone","s":13.57,"e":14.05},{"w":"around","s":14.05,"e":15.13},{"w":"me.","s":15.13,"e":15.47}]},{"id":"A4","collection":"core","kind":"affirmation","num":4,"title":"Healthy Body, Loving Mind","text":"I am grateful to you for the gift of this healthy resilient body, a pure loving mind, always aware that we are all connected and eye that sees the divinity and serenity in everyone around me.","lovedOnesText":null,"audioPath":"assets/audio/voice/A4.mp3","duration":23.92,"restAfter":0.4,"words":[{"w":"I","s":0.3,"e":0.44},{"w":"am","s":0.44,"e":0.66},{"w":"grateful","s":0.66,"e":1.06},{"w":"to","s":1.06,"e":1.32},{"w":"you","s":1.32,"e":1.58},{"w":"for","s":2.28,"e":2.4},{"w":"the","s":2.4,"e":2.6},{"w":"gift","s":2.6,"e":2.92},{"w":"of","s":2.92,"e":3.32},{"w":"this","s":4.22,"e":4.48},{"w":"healthy","s":4.48,"e":5.04},{"w":"resilient","s":5.04,"e":6.36},{"w":"body,","s":6.36,"e":7.06},{"w":"a","s":8.28,"e":8.5},{"w":"pure","s":8.5,"e":8.82},{"w":"loving","s":8.82,"e":9.14},{"w":"mind,","s":9.14,"e":9.64},{"w":"always","s":11.16,"e":11.5},{"w":"aware","s":11.5,"e":12.0},{"w":"that","s":12.0,"e":13.26},{"w":"we","s":13.26,"e":13.5},{"w":"are","s":13.5,"e":13.68},{"w":"all","s":13.68,"e":13.9},{"w":"connected","s":13.9,"e":14.5},{"w":"and","s":14.5,"e":15.96},{"w":"eye","s":15.96,"e":16.34},{"w":"that","s":16.34,"e":17.16},{"w":"sees","s":17.16,"e":17.58},{"w":"the","s":17.58,"e":17.9},{"w":"divinity","s":17.9,"e":18.48},{"w":"and","s":18.48,"e":19.8},{"w":"serenity","s":19.8,"e":20.62},{"w":"in","s":20.62,"e":21.58},{"w":"everyone","s":21.58,"e":22.06},{"w":"around","s":22.06,"e":23.0},{"w":"me.","s":23.0,"e":23.32}]},{"id":"A5","collection":"core","kind":"affirmation","num":5,"title":"Pure Thoughts, Sweet Words, Selfless Deeds","text":"I am grateful to you for shaping me such that my thoughts are always pure and loving. My words are always sweet, polite and respectful. and my deeds are always selfless and noble.","lovedOnesText":null,"audioPath":"assets/audio/voice/A5.mp3","duration":21.34,"restAfter":0.4,"words":[{"w":"I","s":0.3,"e":0.42},{"w":"am","s":0.42,"e":0.56},{"w":"grateful","s":0.56,"e":0.96},{"w":"to","s":0.96,"e":1.2},{"w":"you","s":1.2,"e":1.46},{"w":"for","s":1.46,"e":2.34},{"w":"shaping","s":2.34,"e":2.76},{"w":"me","s":2.76,"e":3.02},{"w":"such","s":3.02,"e":3.38},{"w":"that","s":4.48,"e":4.68},{"w":"my","s":4.68,"e":5.0},{"w":"thoughts","s":5.0,"e":5.54},{"w":"are","s":5.54,"e":6.18},{"w":"always","s":6.18,"e":6.64},{"w":"pure","s":6.64,"e":6.98},{"w":"and","s":6.98,"e":7.24},{"w":"loving.","s":7.24,"e":7.52},{"w":"My","s":9.04,"e":9.3},{"w":"words","s":9.3,"e":9.78},{"w":"are","s":9.78,"e":10.76},{"w":"always","s":10.76,"e":11.36},{"w":"sweet,","s":11.36,"e":11.92},{"w":"polite","s":12.84,"e":13.24},{"w":"and","s":13.24,"e":13.94},{"w":"respectful.","s":13.94,"e":14.64},{"w":"and","s":14.64,"e":16.22},{"w":"my","s":16.22,"e":16.46},{"w":"deeds","s":16.46,"e":16.84},{"w":"are","s":16.84,"e":17.18},{"w":"always","s":17.18,"e":17.94},{"w":"selfless","s":17.94,"e":18.72},{"w":"and","s":18.72,"e":19.7},{"w":"noble.","s":19.7,"e":20.74}]},{"id":"A6","collection":"core","kind":"affirmation","num":6,"title":"Love, Dignity & Respect","text":"I am grateful to you for shaping me such that I respond to everyone with love, dignity and respect.","lovedOnesText":null,"audioPath":"assets/audio/voice/A6.mp3","duration":11.75,"restAfter":0.4,"words":[{"w":"I","s":0.3,"e":0.43},{"w":"am","s":0.43,"e":0.77},{"w":"grateful","s":0.77,"e":1.19},{"w":"to","s":1.19,"e":1.49},{"w":"you","s":1.49,"e":1.71},{"w":"for","s":1.71,"e":2.61},{"w":"shaping","s":2.61,"e":3.05},{"w":"me","s":3.05,"e":3.37},{"w":"such","s":3.37,"e":3.73},{"w":"that","s":3.73,"e":4.95},{"w":"I","s":4.95,"e":5.21},{"w":"respond","s":5.21,"e":5.77},{"w":"to","s":5.77,"e":6.05},{"w":"everyone","s":6.05,"e":6.63},{"w":"with","s":7.51,"e":7.73},{"w":"love,","s":7.73,"e":8.17},{"w":"dignity","s":9.19,"e":9.79},{"w":"and","s":9.79,"e":10.59},{"w":"respect.","s":10.59,"e":11.15}]},{"id":"A7","collection":"core","kind":"affirmation","num":7,"title":"Radiating Love & Blessings","text":"I am grateful to you for bestowing upon me the ability to radiate love and blessings to everyone I think about and or interact with.","lovedOnesText":null,"audioPath":"assets/audio/voice/A7.mp3","duration":17.6,"restAfter":0.4,"words":[{"w":"I","s":0.3,"e":0.43},{"w":"am","s":0.43,"e":0.73},{"w":"grateful","s":0.73,"e":1.13},{"w":"to","s":1.13,"e":1.43},{"w":"you","s":1.43,"e":1.69},{"w":"for","s":2.45,"e":2.57},{"w":"bestowing","s":2.57,"e":3.19},{"w":"upon","s":3.19,"e":3.53},{"w":"me","s":3.53,"e":3.93},{"w":"the","s":3.93,"e":5.21},{"w":"ability","s":5.21,"e":5.71},{"w":"to","s":5.71,"e":6.35},{"w":"radiate","s":6.35,"e":7.07},{"w":"love","s":7.84,"e":8.17},{"w":"and","s":8.17,"e":8.65},{"w":"blessings","s":8.65,"e":9.21},{"w":"to","s":9.21,"e":10.73},{"w":"everyone","s":10.73,"e":11.27},{"w":"I","s":11.27,"e":11.91},{"w":"think","s":11.91,"e":12.31},{"w":"about","s":12.31,"e":12.63},{"w":"and","s":12.63,"e":13.65},{"w":"or","s":13.65,"e":13.99},{"w":"interact","s":15.1,"e":15.71},{"w":"with.","s":16.81,"e":17.0}]},{"id":"CLOSE","collection":"core","kind":"closing","num":null,"title":"Closing","text":"Om Shanti Shanti Shanti","lovedOnesText":null,"audioPath":"assets/audio/voice/CLOSE.mp3","duration":4.98,"restAfter":0.4,"words":[{"w":"Om","s":0.3,"e":0.84},{"w":"Shanti","s":0.84,"e":2.16},{"w":"Shanti","s":2.16,"e":3.34},{"w":"Shanti","s":3.34,"e":4.38}]}],"custom":[{"id":"C8","collection":"custom","kind":"affirmation","num":8,"title":"Connected to the Divine","text":"With your love and grace, I am aware that I am a pure, loving, calm, peaceful, powerful soul always connected to the divine.","lovedOnesText":null,"audioPath":null,"duration":15.074,"restAfter":0.6,"words":[{"w":"With","s":0.45,"e":0.878},{"w":"your","s":0.958,"e":1.386},{"w":"love","s":1.466,"e":1.894},{"w":"and","s":1.974,"e":2.38},{"w":"grace,","s":2.46,"e":2.932},{"w":"I","s":3.292,"e":3.654},{"w":"am","s":3.734,"e":4.118},{"w":"aware","s":4.198,"e":4.648},{"w":"that","s":4.728,"e":5.156},{"w":"I","s":5.236,"e":5.598},{"w":"am","s":5.678,"e":6.062},{"w":"a","s":6.142,"e":6.504},{"w":"pure,","s":6.584,"e":7.034},{"w":"loving,","s":7.394,"e":7.888},{"w":"calm,","s":8.248,"e":8.698},{"w":"peaceful,","s":9.058,"e":9.596},{"w":"powerful","s":9.956,"e":10.472},{"w":"soul","s":10.552,"e":10.98},{"w":"always","s":11.06,"e":11.532},{"w":"connected","s":11.612,"e":12.15},{"w":"to","s":12.23,"e":12.614},{"w":"the","s":12.694,"e":13.1},{"w":"divine.","s":13.18,"e":13.674}]},{"id":"C9","collection":"custom","kind":"affirmation","num":9,"title":"Surrounded by Loving Souls","text":"I am grateful to you for surrounding me with very kind, caring, and loving souls.","lovedOnesText":null,"audioPath":null,"duration":10.104,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"surrounding","s":3.388,"e":3.97},{"w":"me","s":4.05,"e":4.434},{"w":"with","s":4.514,"e":4.942},{"w":"very","s":5.022,"e":5.45},{"w":"kind,","s":5.53,"e":5.98},{"w":"caring,","s":6.34,"e":6.834},{"w":"and","s":7.194,"e":7.6},{"w":"loving","s":7.68,"e":8.152},{"w":"souls.","s":8.232,"e":8.704}]},{"id":"C10","collection":"custom","kind":"affirmation","num":10,"title":"Inner Connection & Serenity","text":"As I engage more with God loving people, I feel more connected with my inner self, and more aware of the serenity and divinity of those around me.","lovedOnesText":null,"audioPath":null,"duration":16.708,"restAfter":0.6,"words":[{"w":"As","s":0.45,"e":0.834},{"w":"I","s":0.914,"e":1.276},{"w":"engage","s":1.356,"e":1.828},{"w":"more","s":1.908,"e":2.336},{"w":"with","s":2.416,"e":2.844},{"w":"God","s":2.924,"e":3.33},{"w":"loving","s":3.41,"e":3.882},{"w":"people,","s":3.962,"e":4.456},{"w":"I","s":4.816,"e":5.178},{"w":"feel","s":5.258,"e":5.686},{"w":"more","s":5.766,"e":6.194},{"w":"connected","s":6.274,"e":6.812},{"w":"with","s":6.892,"e":7.32},{"w":"my","s":7.4,"e":7.784},{"w":"inner","s":7.864,"e":8.314},{"w":"self,","s":8.394,"e":8.844},{"w":"and","s":9.204,"e":9.61},{"w":"more","s":9.69,"e":10.118},{"w":"aware","s":10.198,"e":10.648},{"w":"of","s":10.728,"e":11.112},{"w":"the","s":11.192,"e":11.598},{"w":"serenity","s":11.678,"e":12.194},{"w":"and","s":12.274,"e":12.68},{"w":"divinity","s":12.76,"e":13.276},{"w":"of","s":13.356,"e":13.74},{"w":"those","s":13.82,"e":14.27},{"w":"around","s":14.35,"e":14.822},{"w":"me.","s":14.902,"e":15.308}]},{"id":"C11","collection":"custom","kind":"affirmation","num":11,"title":"Love, Dignity & Respect","text":"I am grateful to you for making me respond to everyone with love, dignity, and respect.","lovedOnesText":null,"audioPath":null,"duration":10.634,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"making","s":3.388,"e":3.86},{"w":"me","s":3.94,"e":4.324},{"w":"respond","s":4.404,"e":4.898},{"w":"to","s":4.978,"e":5.362},{"w":"everyone","s":5.442,"e":5.958},{"w":"with","s":6.038,"e":6.466},{"w":"love,","s":6.546,"e":6.996},{"w":"dignity,","s":7.356,"e":7.872},{"w":"and","s":8.232,"e":8.638},{"w":"respect.","s":8.718,"e":9.234}]},{"id":"C12","collection":"custom","kind":"affirmation","num":12,"title":"Healthy Relationships","text":"I am grateful to you for making me physically and mentally healthy and all my relations are mutually loving and respectful.","lovedOnesText":null,"audioPath":null,"duration":12.856,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"making","s":3.388,"e":3.86},{"w":"me","s":3.94,"e":4.324},{"w":"physically","s":4.404,"e":4.964},{"w":"and","s":5.044,"e":5.45},{"w":"mentally","s":5.53,"e":6.046},{"w":"healthy","s":6.126,"e":6.62},{"w":"and","s":6.7,"e":7.106},{"w":"all","s":7.186,"e":7.592},{"w":"my","s":7.672,"e":8.056},{"w":"relations","s":8.136,"e":8.674},{"w":"are","s":8.754,"e":9.16},{"w":"mutually","s":9.24,"e":9.756},{"w":"loving","s":9.836,"e":10.308},{"w":"and","s":10.388,"e":10.794},{"w":"respectful.","s":10.874,"e":11.456}]},{"id":"C13","collection":"custom","kind":"affirmation","num":13,"title":"Radiating Love","text":"I radiate love and blessings to everyone I think of or interact with.","lovedOnesText":null,"audioPath":null,"duration":8.484,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"radiate","s":0.892,"e":1.386},{"w":"love","s":1.466,"e":1.894},{"w":"and","s":1.974,"e":2.38},{"w":"blessings","s":2.46,"e":2.998},{"w":"to","s":3.078,"e":3.462},{"w":"everyone","s":3.542,"e":4.058},{"w":"I","s":4.138,"e":4.5},{"w":"think","s":4.58,"e":5.03},{"w":"of","s":5.11,"e":5.494},{"w":"or","s":5.574,"e":5.958},{"w":"interact","s":6.038,"e":6.554},{"w":"with.","s":6.634,"e":7.084}]},{"id":"C14","collection":"custom","kind":"affirmation","num":14,"title":"Recognizing Virtues & Joy","text":"I am grateful for your giving me the insight to recognize the virtues in those around me, and share with them how I think of them; I feel very joyful.","lovedOnesText":null,"audioPath":null,"duration":17.592,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"for","s":1.952,"e":2.358},{"w":"your","s":2.438,"e":2.866},{"w":"giving","s":2.946,"e":3.418},{"w":"me","s":3.498,"e":3.882},{"w":"the","s":3.962,"e":4.368},{"w":"insight","s":4.448,"e":4.942},{"w":"to","s":5.022,"e":5.406},{"w":"recognize","s":5.486,"e":6.024},{"w":"the","s":6.104,"e":6.51},{"w":"virtues","s":6.59,"e":7.084},{"w":"in","s":7.164,"e":7.548},{"w":"those","s":7.628,"e":8.078},{"w":"around","s":8.158,"e":8.63},{"w":"me,","s":8.71,"e":9.116},{"w":"and","s":9.476,"e":9.882},{"w":"share","s":9.962,"e":10.412},{"w":"with","s":10.492,"e":10.92},{"w":"them","s":11.0,"e":11.428},{"w":"how","s":11.508,"e":11.914},{"w":"I","s":11.994,"e":12.356},{"w":"think","s":12.436,"e":12.886},{"w":"of","s":12.966,"e":13.35},{"w":"them;","s":13.43,"e":13.88},{"w":"I","s":14.24,"e":14.602},{"w":"feel","s":14.682,"e":15.11},{"w":"very","s":15.19,"e":15.618},{"w":"joyful.","s":15.698,"e":16.192}]},{"id":"C15","collection":"custom","kind":"affirmation","num":15,"title":"Joy Through Connection","text":"Connecting with people and learning something from each other also enhances my happiness.","lovedOnesText":null,"audioPath":null,"duration":8.924,"restAfter":0.6,"words":[{"w":"Connecting","s":0.45,"e":1.01},{"w":"with","s":1.09,"e":1.518},{"w":"people","s":1.598,"e":2.07},{"w":"and","s":2.15,"e":2.556},{"w":"learning","s":2.636,"e":3.152},{"w":"something","s":3.232,"e":3.77},{"w":"from","s":3.85,"e":4.278},{"w":"each","s":4.358,"e":4.786},{"w":"other","s":4.866,"e":5.316},{"w":"also","s":5.396,"e":5.824},{"w":"enhances","s":5.904,"e":6.42},{"w":"my","s":6.5,"e":6.884},{"w":"happiness.","s":6.964,"e":7.524}]},{"id":"C16","collection":"custom","kind":"affirmation","num":16,"title":"Healthy Body, Creative Mind","text":"I am grateful to you for bestowing upon me the gift of a healthy resilient human body, a constructive creative loving mind.","lovedOnesText":null,"audioPath":null,"duration":13.534,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"bestowing","s":3.388,"e":3.926},{"w":"upon","s":4.006,"e":4.434},{"w":"me","s":4.514,"e":4.898},{"w":"the","s":4.978,"e":5.384},{"w":"gift","s":5.464,"e":5.892},{"w":"of","s":5.972,"e":6.356},{"w":"a","s":6.436,"e":6.798},{"w":"healthy","s":6.878,"e":7.372},{"w":"resilient","s":7.452,"e":7.99},{"w":"human","s":8.07,"e":8.52},{"w":"body,","s":8.6,"e":9.05},{"w":"a","s":9.41,"e":9.772},{"w":"constructive","s":9.852,"e":10.456},{"w":"creative","s":10.536,"e":11.052},{"w":"loving","s":11.132,"e":11.604},{"w":"mind.","s":11.684,"e":12.134}]},{"id":"C17","collection":"custom","kind":"affirmation","num":17,"title":"Restful Sleep","text":"I am grateful to you for bestowing upon me the gift of restful, rejuvenating sleep every night so that I can wake up well rested, calm, and vibrant every morning to enjoy the experiences of your magnificent creation.","lovedOnesText":null,"audioPath":null,"duration":22.508,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"bestowing","s":3.388,"e":3.926},{"w":"upon","s":4.006,"e":4.434},{"w":"me","s":4.514,"e":4.898},{"w":"the","s":4.978,"e":5.384},{"w":"gift","s":5.464,"e":5.892},{"w":"of","s":5.972,"e":6.356},{"w":"restful,","s":6.436,"e":6.952},{"w":"rejuvenating","s":7.312,"e":7.916},{"w":"sleep","s":7.996,"e":8.446},{"w":"every","s":8.526,"e":8.976},{"w":"night","s":9.056,"e":9.506},{"w":"so","s":9.586,"e":9.97},{"w":"that","s":10.05,"e":10.478},{"w":"I","s":10.558,"e":10.92},{"w":"can","s":11.0,"e":11.406},{"w":"wake","s":11.486,"e":11.914},{"w":"up","s":11.994,"e":12.378},{"w":"well","s":12.458,"e":12.886},{"w":"rested,","s":12.966,"e":13.46},{"w":"calm,","s":13.82,"e":14.27},{"w":"and","s":14.63,"e":15.036},{"w":"vibrant","s":15.116,"e":15.61},{"w":"every","s":15.69,"e":16.14},{"w":"morning","s":16.22,"e":16.714},{"w":"to","s":16.794,"e":17.178},{"w":"enjoy","s":17.258,"e":17.708},{"w":"the","s":17.788,"e":18.194},{"w":"experiences","s":18.274,"e":18.856},{"w":"of","s":18.936,"e":19.32},{"w":"your","s":19.4,"e":19.828},{"w":"magnificent","s":19.908,"e":20.49},{"w":"creation.","s":20.57,"e":21.108}]}],"self":[{"id":"S1","collection":"self","kind":"affirmation","num":1,"title":"I honor my journey.","text":"I acknowledge every experience, every struggle, every sacrifice, and every blessing that has shaped who I am today. I embrace my journey with gratitude, without judgment or regret.","lovedOnesText":null,"audioPath":null,"duration":18.486,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"acknowledge","s":0.892,"e":1.474},{"w":"every","s":1.554,"e":2.004},{"w":"experience,","s":2.084,"e":2.666},{"w":"every","s":3.026,"e":3.476},{"w":"struggle,","s":3.556,"e":4.094},{"w":"every","s":4.454,"e":4.904},{"w":"sacrifice,","s":4.984,"e":5.544},{"w":"and","s":5.904,"e":6.31},{"w":"every","s":6.39,"e":6.84},{"w":"blessing","s":6.92,"e":7.436},{"w":"that","s":7.516,"e":7.944},{"w":"has","s":8.024,"e":8.43},{"w":"shaped","s":8.51,"e":8.982},{"w":"who","s":9.062,"e":9.468},{"w":"I","s":9.548,"e":9.91},{"w":"am","s":9.99,"e":10.374},{"w":"today.","s":10.454,"e":10.926},{"w":"I","s":11.476,"e":11.838},{"w":"embrace","s":11.918,"e":12.412},{"w":"my","s":12.492,"e":12.876},{"w":"journey","s":12.956,"e":13.45},{"w":"with","s":13.53,"e":13.958},{"w":"gratitude,","s":14.038,"e":14.598},{"w":"without","s":14.958,"e":15.452},{"w":"judgment","s":15.532,"e":16.048},{"w":"or","s":16.128,"e":16.512},{"w":"regret.","s":16.592,"e":17.086}]},{"id":"S2","collection":"self","kind":"affirmation","num":2,"title":"I honor the divine within me.","text":"Beyond my name, identity, relationships, and worldly roles, I am an expression of universal consciousness. I bow to that sacred presence within myself.","lovedOnesText":null,"audioPath":null,"duration":15.77,"restAfter":0.6,"words":[{"w":"Beyond","s":0.45,"e":0.922},{"w":"my","s":1.002,"e":1.386},{"w":"name,","s":1.466,"e":1.916},{"w":"identity,","s":2.276,"e":2.814},{"w":"relationships,","s":3.174,"e":3.778},{"w":"and","s":4.138,"e":4.544},{"w":"worldly","s":4.624,"e":5.118},{"w":"roles,","s":5.198,"e":5.67},{"w":"I","s":6.03,"e":6.392},{"w":"am","s":6.472,"e":6.856},{"w":"an","s":6.936,"e":7.32},{"w":"expression","s":7.4,"e":7.96},{"w":"of","s":8.04,"e":8.424},{"w":"universal","s":8.504,"e":9.042},{"w":"consciousness.","s":9.122,"e":9.726},{"w":"I","s":10.276,"e":10.638},{"w":"bow","s":10.718,"e":11.124},{"w":"to","s":11.204,"e":11.588},{"w":"that","s":11.668,"e":12.096},{"w":"sacred","s":12.176,"e":12.648},{"w":"presence","s":12.728,"e":13.244},{"w":"within","s":13.324,"e":13.796},{"w":"myself.","s":13.876,"e":14.37}]},{"id":"S3","collection":"self","kind":"affirmation","num":3,"title":"I honor the healer within me.","text":"As I dedicate myself to the healing and well-being of others, I recognize that my own body, mind, and soul deserve the same compassion, nourishment, and care.","lovedOnesText":null,"audioPath":null,"duration":17.414,"restAfter":0.6,"words":[{"w":"As","s":0.45,"e":0.834},{"w":"I","s":0.914,"e":1.276},{"w":"dedicate","s":1.356,"e":1.872},{"w":"myself","s":1.952,"e":2.424},{"w":"to","s":2.504,"e":2.888},{"w":"the","s":2.968,"e":3.374},{"w":"healing","s":3.454,"e":3.948},{"w":"and","s":4.028,"e":4.434},{"w":"well-being","s":4.514,"e":5.074},{"w":"of","s":5.154,"e":5.538},{"w":"others,","s":5.618,"e":6.112},{"w":"I","s":6.472,"e":6.834},{"w":"recognize","s":6.914,"e":7.452},{"w":"that","s":7.532,"e":7.96},{"w":"my","s":8.04,"e":8.424},{"w":"own","s":8.504,"e":8.91},{"w":"body,","s":8.99,"e":9.44},{"w":"mind,","s":9.8,"e":10.25},{"w":"and","s":10.61,"e":11.016},{"w":"soul","s":11.096,"e":11.524},{"w":"deserve","s":11.604,"e":12.098},{"w":"the","s":12.178,"e":12.584},{"w":"same","s":12.664,"e":13.092},{"w":"compassion,","s":13.172,"e":13.754},{"w":"nourishment,","s":14.114,"e":14.718},{"w":"and","s":15.078,"e":15.484},{"w":"care.","s":15.564,"e":16.014}]},{"id":"S4","collection":"self","kind":"affirmation","num":4,"title":"I honor my imperfections.","text":"I give myself permission to be human, to make mistakes, to feel vulnerable, and to continue learning. I do not need to be perfect to be at peace with myself.","lovedOnesText":null,"audioPath":null,"duration":18.496,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"give","s":0.892,"e":1.32},{"w":"myself","s":1.4,"e":1.872},{"w":"permission","s":1.952,"e":2.512},{"w":"to","s":2.592,"e":2.976},{"w":"be","s":3.056,"e":3.44},{"w":"human,","s":3.52,"e":3.992},{"w":"to","s":4.352,"e":4.736},{"w":"make","s":4.816,"e":5.244},{"w":"mistakes,","s":5.324,"e":5.862},{"w":"to","s":6.222,"e":6.606},{"w":"feel","s":6.686,"e":7.114},{"w":"vulnerable,","s":7.194,"e":7.776},{"w":"and","s":8.136,"e":8.542},{"w":"to","s":8.622,"e":9.006},{"w":"continue","s":9.086,"e":9.602},{"w":"learning.","s":9.682,"e":10.22},{"w":"I","s":10.77,"e":11.132},{"w":"do","s":11.212,"e":11.596},{"w":"not","s":11.676,"e":12.082},{"w":"need","s":12.162,"e":12.59},{"w":"to","s":12.67,"e":13.054},{"w":"be","s":13.134,"e":13.518},{"w":"perfect","s":13.598,"e":14.092},{"w":"to","s":14.172,"e":14.556},{"w":"be","s":14.636,"e":15.02},{"w":"at","s":15.1,"e":15.484},{"w":"peace","s":15.564,"e":16.014},{"w":"with","s":16.094,"e":16.522},{"w":"myself.","s":16.602,"e":17.096}]},{"id":"S5","collection":"self","kind":"affirmation","num":5,"title":"I honor my inner silence.","text":"Beyond the noise of responsibilities, expectations, and ambitions, there is a sacred space within me. I allow myself to rest in that silence.","lovedOnesText":null,"audioPath":null,"duration":15.226,"restAfter":0.6,"words":[{"w":"Beyond","s":0.45,"e":0.922},{"w":"the","s":1.002,"e":1.408},{"w":"noise","s":1.488,"e":1.938},{"w":"of","s":2.018,"e":2.402},{"w":"responsibilities,","s":2.482,"e":3.086},{"w":"expectations,","s":3.446,"e":4.05},{"w":"and","s":4.41,"e":4.816},{"w":"ambitions,","s":4.896,"e":5.456},{"w":"there","s":5.816,"e":6.266},{"w":"is","s":6.346,"e":6.73},{"w":"a","s":6.81,"e":7.172},{"w":"sacred","s":7.252,"e":7.724},{"w":"space","s":7.804,"e":8.254},{"w":"within","s":8.334,"e":8.806},{"w":"me.","s":8.886,"e":9.292},{"w":"I","s":9.842,"e":10.204},{"w":"allow","s":10.284,"e":10.734},{"w":"myself","s":10.814,"e":11.286},{"w":"to","s":11.366,"e":11.75},{"w":"rest","s":11.83,"e":12.258},{"w":"in","s":12.338,"e":12.722},{"w":"that","s":12.802,"e":13.23},{"w":"silence.","s":13.31,"e":13.826}]},{"id":"S6","collection":"self","kind":"affirmation","num":6,"title":"I honor my Dharma.","text":"I am grateful for the opportunity to serve. I shall pursue my purpose with sincerity and dedication, without becoming attached to the fruits of my actions.","lovedOnesText":null,"audioPath":null,"duration":16.3,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"for","s":1.952,"e":2.358},{"w":"the","s":2.438,"e":2.844},{"w":"opportunity","s":2.924,"e":3.506},{"w":"to","s":3.586,"e":3.97},{"w":"serve.","s":4.05,"e":4.522},{"w":"I","s":5.072,"e":5.434},{"w":"shall","s":5.514,"e":5.964},{"w":"pursue","s":6.044,"e":6.516},{"w":"my","s":6.596,"e":6.98},{"w":"purpose","s":7.06,"e":7.554},{"w":"with","s":7.634,"e":8.062},{"w":"sincerity","s":8.142,"e":8.68},{"w":"and","s":8.76,"e":9.166},{"w":"dedication,","s":9.246,"e":9.828},{"w":"without","s":10.188,"e":10.682},{"w":"becoming","s":10.762,"e":11.278},{"w":"attached","s":11.358,"e":11.874},{"w":"to","s":11.954,"e":12.338},{"w":"the","s":12.418,"e":12.824},{"w":"fruits","s":12.904,"e":13.376},{"w":"of","s":13.456,"e":13.84},{"w":"my","s":13.92,"e":14.304},{"w":"actions.","s":14.384,"e":14.9}]},{"id":"S7","collection":"self","kind":"affirmation","num":7,"title":"I honor my boundaries.","text":"I can be compassionate without carrying everyone's burdens. I can serve others without abandoning myself. I give myself permission to rest, rejuvenate, and simply be.","lovedOnesText":null,"audioPath":null,"duration":16.872,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"can","s":0.892,"e":1.298},{"w":"be","s":1.378,"e":1.762},{"w":"compassionate","s":1.842,"e":2.446},{"w":"without","s":2.526,"e":3.02},{"w":"carrying","s":3.1,"e":3.616},{"w":"everyone's","s":3.696,"e":4.256},{"w":"burdens.","s":4.336,"e":4.852},{"w":"I","s":5.402,"e":5.764},{"w":"can","s":5.844,"e":6.25},{"w":"serve","s":6.33,"e":6.78},{"w":"others","s":6.86,"e":7.332},{"w":"without","s":7.412,"e":7.906},{"w":"abandoning","s":7.986,"e":8.546},{"w":"myself.","s":8.626,"e":9.12},{"w":"I","s":9.67,"e":10.032},{"w":"give","s":10.112,"e":10.54},{"w":"myself","s":10.62,"e":11.092},{"w":"permission","s":11.172,"e":11.732},{"w":"to","s":11.812,"e":12.196},{"w":"rest,","s":12.276,"e":12.726},{"w":"rejuvenate,","s":13.086,"e":13.668},{"w":"and","s":14.028,"e":14.434},{"w":"simply","s":14.514,"e":14.986},{"w":"be.","s":15.066,"e":15.472}]},{"id":"S8","collection":"self","kind":"affirmation","num":8,"title":"I honor the wisdom of my soul.","text":"I trust the deeper intelligence that guides my journey. I recognize that not everything needs to be controlled, understood, or resolved immediately.","lovedOnesText":null,"audioPath":null,"duration":14.834,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"trust","s":0.892,"e":1.342},{"w":"the","s":1.422,"e":1.828},{"w":"deeper","s":1.908,"e":2.38},{"w":"intelligence","s":2.46,"e":3.064},{"w":"that","s":3.144,"e":3.572},{"w":"guides","s":3.652,"e":4.124},{"w":"my","s":4.204,"e":4.588},{"w":"journey.","s":4.668,"e":5.184},{"w":"I","s":5.734,"e":6.096},{"w":"recognize","s":6.176,"e":6.714},{"w":"that","s":6.794,"e":7.222},{"w":"not","s":7.302,"e":7.708},{"w":"everything","s":7.788,"e":8.348},{"w":"needs","s":8.428,"e":8.878},{"w":"to","s":8.958,"e":9.342},{"w":"be","s":9.422,"e":9.806},{"w":"controlled,","s":9.886,"e":10.468},{"w":"understood,","s":10.828,"e":11.41},{"w":"or","s":11.77,"e":12.154},{"w":"resolved","s":12.234,"e":12.75},{"w":"immediately.","s":12.83,"e":13.434}]},{"id":"S9","collection":"self","kind":"affirmation","num":9,"title":"I honor my evolution.","text":"I release the need to remain who I have always been. I welcome new dimensions of myself with openness, courage, and curiosity.","lovedOnesText":null,"audioPath":null,"duration":14.35,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"release","s":0.892,"e":1.386},{"w":"the","s":1.466,"e":1.872},{"w":"need","s":1.952,"e":2.38},{"w":"to","s":2.46,"e":2.844},{"w":"remain","s":2.924,"e":3.396},{"w":"who","s":3.476,"e":3.882},{"w":"I","s":3.962,"e":4.324},{"w":"have","s":4.404,"e":4.832},{"w":"always","s":4.912,"e":5.384},{"w":"been.","s":5.464,"e":5.914},{"w":"I","s":6.464,"e":6.826},{"w":"welcome","s":6.906,"e":7.4},{"w":"new","s":7.48,"e":7.886},{"w":"dimensions","s":7.966,"e":8.526},{"w":"of","s":8.606,"e":8.99},{"w":"myself","s":9.07,"e":9.542},{"w":"with","s":9.622,"e":10.05},{"w":"openness,","s":10.13,"e":10.668},{"w":"courage,","s":11.028,"e":11.544},{"w":"and","s":11.904,"e":12.31},{"w":"curiosity.","s":12.39,"e":12.95}]},{"id":"S10","collection":"self","kind":"affirmation","num":10,"title":"I honor my existence beyond my accomplishments.","text":"My worth is not determined by my achievements, positions, recognition, or what I do for others. I am worthy simply because I exist.","lovedOnesText":null,"audioPath":null,"duration":15.116,"restAfter":0.6,"words":[{"w":"My","s":0.45,"e":0.834},{"w":"worth","s":0.914,"e":1.364},{"w":"is","s":1.444,"e":1.828},{"w":"not","s":1.908,"e":2.314},{"w":"determined","s":2.394,"e":2.954},{"w":"by","s":3.034,"e":3.418},{"w":"my","s":3.498,"e":3.882},{"w":"achievements,","s":3.962,"e":4.566},{"w":"positions,","s":4.926,"e":5.486},{"w":"recognition,","s":5.846,"e":6.45},{"w":"or","s":6.81,"e":7.194},{"w":"what","s":7.274,"e":7.702},{"w":"I","s":7.782,"e":8.144},{"w":"do","s":8.224,"e":8.608},{"w":"for","s":8.688,"e":9.094},{"w":"others.","s":9.174,"e":9.668},{"w":"I","s":10.218,"e":10.58},{"w":"am","s":10.66,"e":11.044},{"w":"worthy","s":11.124,"e":11.596},{"w":"simply","s":11.676,"e":12.148},{"w":"because","s":12.228,"e":12.722},{"w":"I","s":12.802,"e":13.164},{"w":"exist.","s":13.244,"e":13.716}]}],"personalized":[{"id":"P1","collection":"personalized","kind":"affirmation","num":1,"title":"Studies and Focus","text":"I am grateful to you for giving me the focus, concentration, discipline, and confidence to practice [subject] consistently, ask for help when I need it, and steadily improve.","lovedOnesText":null,"audioPath":null,"duration":18.098,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"giving","s":3.388,"e":3.86},{"w":"me","s":3.94,"e":4.324},{"w":"the","s":4.404,"e":4.81},{"w":"focus,","s":4.89,"e":5.362},{"w":"concentration,","s":5.722,"e":6.326},{"w":"discipline,","s":6.686,"e":7.268},{"w":"and","s":7.628,"e":8.034},{"w":"confidence","s":8.114,"e":8.674},{"w":"to","s":8.754,"e":9.138},{"w":"practice","s":9.218,"e":9.734},{"w":"[subject]","s":9.814,"e":10.352},{"w":"consistently,","s":10.432,"e":11.036},{"w":"ask","s":11.396,"e":11.802},{"w":"for","s":11.882,"e":12.288},{"w":"help","s":12.368,"e":12.796},{"w":"when","s":12.876,"e":13.304},{"w":"I","s":13.384,"e":13.746},{"w":"need","s":13.826,"e":14.254},{"w":"it,","s":14.334,"e":14.74},{"w":"and","s":15.1,"e":15.506},{"w":"steadily","s":15.586,"e":16.102},{"w":"improve.","s":16.182,"e":16.698}]},{"id":"P2","collection":"personalized","kind":"affirmation","num":2,"title":"Health and Well-Being","text":"I am grateful to you for guiding me to listen to my body, make nourishing choices, rest appropriately, move with care, and take the right steps toward physical, emotional, and spiritual health.","lovedOnesText":null,"audioPath":null,"duration":20.41,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"guiding","s":3.388,"e":3.882},{"w":"me","s":3.962,"e":4.346},{"w":"to","s":4.426,"e":4.81},{"w":"listen","s":4.89,"e":5.362},{"w":"to","s":5.442,"e":5.826},{"w":"my","s":5.906,"e":6.29},{"w":"body,","s":6.37,"e":6.82},{"w":"make","s":7.18,"e":7.608},{"w":"nourishing","s":7.688,"e":8.248},{"w":"choices,","s":8.328,"e":8.844},{"w":"rest","s":9.204,"e":9.632},{"w":"appropriately,","s":9.712,"e":10.316},{"w":"move","s":10.676,"e":11.104},{"w":"with","s":11.184,"e":11.612},{"w":"care,","s":11.692,"e":12.142},{"w":"and","s":12.502,"e":12.908},{"w":"take","s":12.988,"e":13.416},{"w":"the","s":13.496,"e":13.902},{"w":"right","s":13.982,"e":14.432},{"w":"steps","s":14.512,"e":14.962},{"w":"toward","s":15.042,"e":15.514},{"w":"physical,","s":15.594,"e":16.132},{"w":"emotional,","s":16.492,"e":17.052},{"w":"and","s":17.412,"e":17.818},{"w":"spiritual","s":17.898,"e":18.436},{"w":"health.","s":18.516,"e":19.01}]},{"id":"P3","collection":"personalized","kind":"affirmation","num":3,"title":"Healing to Health","text":"I am grateful to you for healing me to perfect physical, emotional, and spiritual health.","lovedOnesText":"I am grateful to you for healing dear XXX to perfect physical, emotional, and spiritual health.","audioPath":null,"duration":19.79,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"healing","s":3.388,"e":3.882},{"w":"me","s":3.962,"e":4.346},{"w":"to","s":4.426,"e":4.81},{"w":"perfect","s":4.89,"e":5.384},{"w":"physical,","s":5.464,"e":6.002},{"w":"emotional,","s":6.362,"e":6.922},{"w":"and","s":7.282,"e":7.688},{"w":"spiritual","s":7.768,"e":8.306},{"w":"health.","s":8.386,"e":8.88},{"w":"I","s":9.43,"e":9.792},{"w":"am","s":9.872,"e":10.256},{"w":"grateful","s":10.336,"e":10.852},{"w":"to","s":10.932,"e":11.316},{"w":"you","s":11.396,"e":11.802},{"w":"for","s":11.882,"e":12.288},{"w":"healing","s":12.368,"e":12.862},{"w":"dear","s":12.942,"e":13.37},{"w":"XXX","s":13.45,"e":13.856},{"w":"to","s":13.936,"e":14.32},{"w":"perfect","s":14.4,"e":14.894},{"w":"physical,","s":14.974,"e":15.512},{"w":"emotional,","s":15.872,"e":16.432},{"w":"and","s":16.792,"e":17.198},{"w":"spiritual","s":17.278,"e":17.816},{"w":"health.","s":17.896,"e":18.39}]},{"id":"P4","collection":"personalized","kind":"affirmation","num":4,"title":"Relationships in General","text":"I am grateful to you for all my relationships being mutually loving, respecting, and supportive.","lovedOnesText":"I am grateful to you for all of dear XXX’s relationships being mutually loving, respectful, and supportive.","audioPath":null,"duration":20.562,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"all","s":3.388,"e":3.794},{"w":"my","s":3.874,"e":4.258},{"w":"relationships","s":4.338,"e":4.942},{"w":"being","s":5.022,"e":5.472},{"w":"mutually","s":5.552,"e":6.068},{"w":"loving,","s":6.148,"e":6.642},{"w":"respecting,","s":7.002,"e":7.584},{"w":"and","s":7.944,"e":8.35},{"w":"supportive.","s":8.43,"e":9.012},{"w":"I","s":9.562,"e":9.924},{"w":"am","s":10.004,"e":10.388},{"w":"grateful","s":10.468,"e":10.984},{"w":"to","s":11.064,"e":11.448},{"w":"you","s":11.528,"e":11.934},{"w":"for","s":12.014,"e":12.42},{"w":"all","s":12.5,"e":12.906},{"w":"of","s":12.986,"e":13.37},{"w":"dear","s":13.45,"e":13.878},{"w":"XXX’s","s":13.958,"e":14.408},{"w":"relationships","s":14.488,"e":15.092},{"w":"being","s":15.172,"e":15.622},{"w":"mutually","s":15.702,"e":16.218},{"w":"loving,","s":16.298,"e":16.792},{"w":"respectful,","s":17.152,"e":17.734},{"w":"and","s":18.094,"e":18.5},{"w":"supportive.","s":18.58,"e":19.162}]},{"id":"P5","collection":"personalized","kind":"affirmation","num":5,"title":"Repairing a Specific Relationship","text":"I am grateful to you for the gift of bringing my friend(s) back to me.","lovedOnesText":"I am grateful to you for the gift of bringing dear XXX’s friend(s) back to him/her.","audioPath":null,"duration":17.988,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"the","s":3.388,"e":3.794},{"w":"gift","s":3.874,"e":4.302},{"w":"of","s":4.382,"e":4.766},{"w":"bringing","s":4.846,"e":5.362},{"w":"my","s":5.442,"e":5.826},{"w":"friend(s)","s":5.906,"e":6.444},{"w":"back","s":6.524,"e":6.952},{"w":"to","s":7.032,"e":7.416},{"w":"me.","s":7.496,"e":7.902},{"w":"I","s":8.452,"e":8.814},{"w":"am","s":8.894,"e":9.278},{"w":"grateful","s":9.358,"e":9.874},{"w":"to","s":9.954,"e":10.338},{"w":"you","s":10.418,"e":10.824},{"w":"for","s":10.904,"e":11.31},{"w":"the","s":11.39,"e":11.796},{"w":"gift","s":11.876,"e":12.304},{"w":"of","s":12.384,"e":12.768},{"w":"bringing","s":12.848,"e":13.364},{"w":"dear","s":13.444,"e":13.872},{"w":"XXX’s","s":13.952,"e":14.402},{"w":"friend(s)","s":14.482,"e":15.02},{"w":"back","s":15.1,"e":15.528},{"w":"to","s":15.608,"e":15.992},{"w":"him/her.","s":16.072,"e":16.588}]},{"id":"P6","collection":"personalized","kind":"affirmation","num":6,"title":"Success in Studies","text":"I am grateful to you for leading me to focus on and excel in studies.","lovedOnesText":"I am grateful to you for leading dear XXX to focus on and excel in studies.","audioPath":null,"duration":17.79,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"leading","s":3.388,"e":3.882},{"w":"me","s":3.962,"e":4.346},{"w":"to","s":4.426,"e":4.81},{"w":"focus","s":4.89,"e":5.34},{"w":"on","s":5.42,"e":5.804},{"w":"and","s":5.884,"e":6.29},{"w":"excel","s":6.37,"e":6.82},{"w":"in","s":6.9,"e":7.284},{"w":"studies.","s":7.364,"e":7.88},{"w":"I","s":8.43,"e":8.792},{"w":"am","s":8.872,"e":9.256},{"w":"grateful","s":9.336,"e":9.852},{"w":"to","s":9.932,"e":10.316},{"w":"you","s":10.396,"e":10.802},{"w":"for","s":10.882,"e":11.288},{"w":"leading","s":11.368,"e":11.862},{"w":"dear","s":11.942,"e":12.37},{"w":"XXX","s":12.45,"e":12.856},{"w":"to","s":12.936,"e":13.32},{"w":"focus","s":13.4,"e":13.85},{"w":"on","s":13.93,"e":14.314},{"w":"and","s":14.394,"e":14.8},{"w":"excel","s":14.88,"e":15.33},{"w":"in","s":15.41,"e":15.794},{"w":"studies.","s":15.874,"e":16.39}]},{"id":"P7","collection":"personalized","kind":"affirmation","num":7,"title":"Happiness and Joy","text":"I am grateful to you for shaping me to be happy and joyful in all situations.","lovedOnesText":"I am grateful to you for shaping dear XXX to be happy and joyful in all situations.","audioPath":null,"duration":18.938,"restAfter":0.6,"words":[{"w":"I","s":0.45,"e":0.812},{"w":"am","s":0.892,"e":1.276},{"w":"grateful","s":1.356,"e":1.872},{"w":"to","s":1.952,"e":2.336},{"w":"you","s":2.416,"e":2.822},{"w":"for","s":2.902,"e":3.308},{"w":"shaping","s":3.388,"e":3.882},{"w":"me","s":3.962,"e":4.346},{"w":"to","s":4.426,"e":4.81},{"w":"be","s":4.89,"e":5.274},{"w":"happy","s":5.354,"e":5.804},{"w":"and","s":5.884,"e":6.29},{"w":"joyful","s":6.37,"e":6.842},{"w":"in","s":6.922,"e":7.306},{"w":"all","s":7.386,"e":7.792},{"w":"situations.","s":7.872,"e":8.454},{"w":"I","s":9.004,"e":9.366},{"w":"am","s":9.446,"e":9.83},{"w":"grateful","s":9.91,"e":10.426},{"w":"to","s":10.506,"e":10.89},{"w":"you","s":10.97,"e":11.376},{"w":"for","s":11.456,"e":11.862},{"w":"shaping","s":11.942,"e":12.436},{"w":"dear","s":12.516,"e":12.944},{"w":"XXX","s":13.024,"e":13.43},{"w":"to","s":13.51,"e":13.894},{"w":"be","s":13.974,"e":14.358},{"w":"happy","s":14.438,"e":14.888},{"w":"and","s":14.968,"e":15.374},{"w":"joyful","s":15.454,"e":15.926},{"w":"in","s":16.006,"e":16.39},{"w":"all","s":16.47,"e":16.876},{"w":"situations.","s":16.956,"e":17.538}]}]},"sankalpa":[{"key":"heading","content":"My daily Sankalpa"},{"key":"stanza1","content":"I honor the life that flows through me.\nI honor the body that carries me.\nI honor the mind that enables me to learn and grow.\nI honor the heart that allows me to love and serve.\nI honor the soul that illuminates my journey."},{"key":"stanza2","content":"I release what no longer serves my higher purpose.\nI embrace myself with compassion, gratitude, and acceptance.\nI shall serve without losing myself, love without fear, and live with awareness."},{"key":"stanza3","content":"I am not merely what I do.\nI am the consciousness through which life expresses itself."},{"key":"stanza4","content":"I bow to the divine within me."},{"key":"mantra_sa","content":"ॐ अहं ब्रह्मास्मि"},{"key":"mantra_en","content":"Om Aham Brahmāsmi"},{"key":"stanza5","content":"I am Brahman — my deepest Self is not separate from the infinite reality."},{"key":"stanza6","content":"May I live with purpose, serve with compassion, and rest in the peace of my own being."},{"key":"closing","content":"Om Shanti Shanti Shantiḥ."}],"particles":{"idlePace":0.55,"playingPace":0.85,"count":58},"playback":{"silence":4.0,"repetitions":7,"firstGap":1.0,"multiplier":1.4,"longestGap":30.0,"volume":7,"topGain":0.35,"ambienceChange":2.0,"volumeChange":0.4,"ambienceAlone":1.5}}</script>
+</head>
+<body data-page="practice">
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">❀</span>
+      <span>
+        <strong>INNER DIVINE</strong>
+        <small>Connecting to My Higher Self</small>
+      </span>
+    </a>
+    <a href="index.html">Home</a>
+    <a href="affirmations.html#core" class="active" aria-current="page">Daily Practice</a>
+    <a href="about.html">About</a>
+    <a href="connect.html">Connect</a>
+    <span class="nav-tools">
+      <button id="headerMute" class="nav-icon-btn square" type="button" aria-label="Mute or unmute Tanburi sound" aria-pressed="false"></button>
+      <button id="openSettings" class="nav-icon-btn" type="button" aria-expanded="false">Settings</button>
+    </span>
+  </nav>
 
-</style>
-<style id="unified-practice-styles">
-body .site-nav{justify-content:center;gap:8px;padding:12px 14px;background:rgba(246,238,230,.96)}
-body .site-nav a:not(.brand){padding:10px 16px;border:1px solid #cdbdb1;border-radius:999px;background:#fffaf5;color:#5d4056;font:700 .84rem/1.2 Arial,Helvetica,sans-serif}
-body .site-nav a:not(.brand):hover,body .site-nav a:not(.brand).active{background:#76536d;color:#fff;border-color:#76536d}
-body .site-nav .brand{margin-right:auto;border:0}
-.mode-switch{display:flex;gap:8px;padding:6px;border:1px solid #e0d0c6;border-radius:18px;background:rgba(248,241,236,.98);margin:6px 0 22px;position:sticky;top:72px;z-index:39;box-shadow:0 4px 12px rgba(85,60,76,.08)}
-.mode-switch button{flex:1;padding:13px 18px;border:0;border-radius:13px;background:transparent;color:#76536d;cursor:pointer;font:700 1rem Arial,sans-serif}
-.mode-switch button[aria-selected="true"]{background:#76536d;color:white}
-.journey-unified{display:grid;grid-template-columns:230px minmax(0,1fr);gap:17px;align-items:start;margin:0 0 22px}
-.journey-unified .day-rail{position:sticky;top:90px;max-height:calc(100vh - 110px);overflow:auto;background:#fffaf5;border:1px solid #e4d4c8;border-radius:18px;padding:12px}
-.journey-unified .day-rail h3{font:700 1rem Arial,sans-serif;color:#60435a;margin:2px 0 10px}
-.journey-unified .day-grid{display:grid;grid-template-columns:1fr;gap:6px}
-.journey-unified .day-grid button{display:flex;align-items:center;gap:9px;text-align:left;width:100%;border:1px solid transparent;background:#f9f2ed;border-radius:10px;padding:9px;cursor:pointer;color:#503b4e;font:600 .82rem/1.3 Arial,sans-serif}
-.journey-unified .day-grid button[aria-current="true"]{background:#f2e4eb;border-color:#875976}
-.journey-unified .day-grid button.done .day-no:after{content:" ✓";color:#547a5c}
-.journey-unified .day-no{flex:none;min-width:30px;font-weight:700}
-.journey-unified .day-content{min-width:0}
-.journey-unified .day-header{display:flex;align-items:start;justify-content:space-between;gap:12px;margin:0 0 13px}
-.journey-unified .day-header h2{margin:0;font-size:clamp(1.5rem,2.6vw,2.1rem)}
-.journey-unified .day-header p{margin:2px 0;color:#8b6c7c;font:.82rem Arial,sans-serif}
-.journey-unified .day-header button,.journey-unified .day-bottom button,.journey-unified .day-rail-controls button{padding:10px 14px;border-radius:99px;border:1px solid #cbb7c1;background:#fffaf5;color:#61475b;cursor:pointer;font:700 .78rem Arial,sans-serif}
-.journey-unified .day-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin:14px 0}
-.journey-unified .day-bottom button:first-child{background:#76536d;color:#fff}
-.journey-unified .day-bottom button:disabled{opacity:.4}
-.journey-unified .day-rail-controls{display:flex;gap:6px;margin-top:12px}
-.journey-unified .day-progress{height:7px;background:#ecdfe1;border-radius:9px;overflow:hidden;margin:10px 0}
-.journey-unified .day-progress div{height:100%;background:#76536d;width:0}
-.journey-unified .day-count{font:.8rem Arial,sans-serif;color:#786a75}
-.journey-unified .affirmation-words{background:#fffaf5;border:1px solid #e4d4c8;border-radius:16px;margin:14px 0;padding:17px 22px;font-size:1.08rem;line-height:1.6;color:#5d4056}
-.journey-unified .affirmation-words p{margin:7px 0 0}
-.journey-unified .missing-video{border:1px solid #e1d2c7;background:#fbf3ee;border-radius:17px;padding:35px 22px;text-align:center;color:#705a69}
-.journey-unified .practice-layout{grid-template-columns:minmax(0,1.55fr) minmax(280px,.95fr)}
-[hidden]{display:none!important}
-@media(max-width:1000px){.journey-unified{grid-template-columns:1fr}.journey-unified .day-rail{position:static;max-height:none}.journey-unified .day-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.journey-unified .day-rail h3{margin-bottom:12px}}
-@media(max-width:650px){body .site-nav .brand{display:flex;flex:0 0 auto;font-size:.76rem;gap:5px;margin-right:8px}body .site-nav .brand-mark{font-size:1.35rem}body .site-nav .brand small{font-size:.62rem}body .site-nav{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto}.mode-switch{top:62px}.journey-unified .day-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mode-switch button{padding:11px 6px;font-size:.85rem}.journey-unified .day-header{flex-direction:column}.journey-unified .affirmation-words{padding:14px}.journey-unified .day-grid button{font-size:.75rem}}
-/* The 30-day player follows the same cream, lavender and gold visual language as Core. */
-.journey-unified .day-content{padding:20px;background:linear-gradient(125deg,#fff5e9,#fffaf5 45%,#f8efec);border:1px solid #e2cfb8;border-radius:24px}
-.journey-unified .practice-panel{background:linear-gradient(145deg,#fff9fa,#f5e9eb);box-shadow:0 6px 20px #55334a12}
-.journey-unified .practice-panel h3{font-size:1.65rem}
-.journey-unified .action-row button,.journey-unified .player-controls select,.journey-unified .player-settings,.journey-unified .day-bottom button,.journey-unified .day-header button{font-size:1rem}
-.journey-unified .player-note,.journey-unified .play-status,.journey-unified .video-note{font-size:.95rem}
-.journey-unified .day-grid button{font-size:.95rem;min-height:44px}
-.journey-unified .day-rail h3{font-size:1.2rem}
-.journey-unified .day-count,.journey-unified .day-header p{font-size:.95rem}
-.journey-unified .affirmation-words{font-size:1.13rem}
-@media(max-width:700px){.journey-unified .day-content{padding:12px;border-radius:17px}}
+  <header class="hero">
+    <p class="eyebrow">Inner Divine</p>
+    <h1>Daily Practice</h1>
+    <p class="theme-line">Connecting to My Higher Self</p>
+    <p class="subtitle">Pause, breathe, and let each affirmation rest calmly among softly drifting light and Tanburi sound</p>
+  </header>
 
-/* Core introduction moved below affirmation cards; day-player now shares the actual source player */
-.journey-original-player{min-width:0;margin:0 0 18px}
-.journey-original-player .experience-embed iframe{height:min(70vh,700px);min-height:480px}
-.journey-original-player .journey-player-help{font:400 .9rem/1.5 Arial,sans-serif;color:#786578;margin:10px 4px 0}
-.journey-unified .journey-legacy-player{display:none!important}
-.core-afterword{margin-top:22px;padding:18px 20px;border-top:1px solid #e4d4c8}
-@media(max-width:700px){.journey-original-player .experience-embed iframe{height:65vh;min-height:460px}}
-</style><link rel="stylesheet" href="innerdivine-nav.css?v=20261202-font-restored">
-<style id="affirmation-tabs-option1">
-/* Affirmation practice sections: elegant gold underline, not filled pill buttons. */
-#affirmationTabs.mode-switch{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:clamp(20px,3vw,42px);border:0;border-bottom:1px solid #e5d8cd;border-radius:0;background:#fffaf5;box-shadow:0 6px 12px rgba(85,60,76,.09);margin:5px 0 24px;padding:0 12px 2px;position:sticky;top:72px;z-index:39;isolation:isolate}
-#affirmationTabs.mode-switch>button{flex:0 0 auto;min-height:44px;margin:0;padding:12px 2px 10px;background:transparent;border:0;border-bottom:3px solid transparent;border-radius:0;box-shadow:none;color:#70546a;font:500 1.05rem/1.3 Georgia,"Times New Roman",serif;white-space:nowrap;cursor:pointer}
-#affirmationTabs.mode-switch>button[aria-selected="true"]{background:transparent;border-bottom-color:#bf9648;color:#51334f;font-weight:700}
-#affirmationTabs.mode-switch>button:hover{background:transparent;color:#51334f;border-bottom-color:#dcbf8a}
-#affirmationTabs.mode-switch>button[aria-selected="true"]:hover{border-bottom-color:#bf9648}
-#affirmationTabs.mode-switch>button:focus-visible{outline:2px solid #bf9648;outline-offset:3px}
-#customSection .section{padding-top:16px}
-@media(max-width:700px){#affirmationTabs.mode-switch{flex-wrap:nowrap;gap:22px;overflow-x:auto;scrollbar-width:thin;padding:0 2px 2px;margin:2px 0 19px}#affirmationTabs.mode-switch>button{font-size:.95rem;white-space:nowrap;padding:10px 1px 8px}}
-</style><style id="innerdivine-practice-layout-v3">
-/* Centered custom library introduction; match the Core and Custom grids. */
-#customSection>.section>.page-kicker,
-#customSection>.section>h2{text-align:center}
-#customSection>.section>.intro{max-width:1000px;text-align:center;margin:0 auto 30px;line-height:1.65}
-.core-cards-section .grid-2,
-#customSection .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.core-cards-section .card,
-#customSection .card{min-height:100%;padding:24px 25px;border-radius:19px;background:#fffaf4;border:1px solid #ecdacf}
-.core-cards-section .card:nth-child(4n + 2),
-#customSection .card:nth-child(4n + 2){background:#fbf0f5}
-.core-cards-section .card:nth-child(4n + 3),
-#customSection .card:nth-child(4n + 3){background:#f7f5e9}
-.core-cards-section .card h3,
-#customSection .card h3{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:1.35rem;line-height:1.23;margin:0 0 10px}
-.core-cards-section .card p,
-#customSection .card p{font-family:Georgia,"Times New Roman",serif;font-size:1.02rem;line-height:1.58}
-.core-cards-section .core-number,
-#customSection .core-number{font-size:.95rem}
-/* Compact practice player. Do not zoom the iframe or change the original player. */
-.experience-player-shell{max-width:1100px;width:100%;margin:0 auto 4px}
-.experience-player-shell .player-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 4px 11px;font:500 1rem/1.3 Georgia,"Times New Roman",serif;color:#76536d}
-.experience-player-shell .player-fullscreen{flex:none;background:#fffaf5;border:1px solid #cdb9c6;border-radius:999px;color:#62435c;padding:9px 17px;cursor:pointer;font:600 .91rem/1.3 Georgia,"Times New Roman",serif}
-.experience-player-shell .player-fullscreen:hover{background:#f5e9ef;border-color:#ae8ba2}
-.experience-player-shell .player-fullscreen:focus-visible{outline:3px solid #bf9648;outline-offset:3px}
-.experience-player-shell .experience-embed{width:100%;max-width:100%;border-radius:16px;overflow:hidden;background:#0e1523}
-#corePlayerShell .experience-embed iframe,
-#journeyPlayerShell .experience-embed iframe{display:block;width:100%;height:clamp(420px,53vh,550px);min-height:0;border:0;border-radius:16px;zoom:normal;background:#0e1523}
-.journey-original-player{margin-top:10px}
-.journey-unified .affirmation-words{margin:8px 0 17px;padding:17px 23px;border-left:3px solid #cba14d;background:#fffaf5}
-.journey-unified .affirmation-words strong{display:block;color:#76536d;font-size:1.08rem;font-style:italic}
-.journey-unified .affirmation-words p{font-size:1.1rem;line-height:1.6}
-.journey-unified,
-.journey-unified .day-rail h3,
-.journey-unified .day-grid button,
-.journey-unified .day-header p,
-.journey-unified .day-header button,
-.journey-unified .day-bottom button,
-.journey-unified .day-rail-controls button,
-.journey-unified .day-count,
-.journey-unified .journey-player-help,
-.journey-unified .affirmation-words{font-family:Georgia,"Times New Roman",serif}
-.journey-unified .day-grid button{font-size:.95rem}
-.journey-unified .day-count,.journey-unified .day-header p{font-size:.96rem}
-.journey-unified .day-header button,.journey-unified .day-bottom button,.journey-unified .day-rail-controls button{font-size:.96rem}
-.journey-original-player .journey-player-help{font-family:Georgia,"Times New Roman",serif;font-size:.88rem;line-height:1.5}
-/* Full screen shows the entire original player area and its settings. */
-.experience-player-shell:fullscreen,
-.experience-player-shell:-webkit-full-screen{display:flex;flex-direction:column;width:100vw;height:100vh;max-width:none;max-height:none;padding:12px;background:#0e1523;border-radius:0}
-.experience-player-shell:fullscreen .player-toolbar,
-.experience-player-shell:-webkit-full-screen .player-toolbar{color:#f3e2c8;padding:3px 12px 12px}
-.experience-player-shell:fullscreen .player-fullscreen,
-.experience-player-shell:-webkit-full-screen .player-fullscreen{background:#faf2e9;color:#5d4056}
-.experience-player-shell:fullscreen .experience-embed,
-.experience-player-shell:-webkit-full-screen .experience-embed{flex:1;min-height:0;max-height:none;border-radius:0}
-.experience-player-shell:fullscreen .experience-embed iframe,
-.experience-player-shell:-webkit-full-screen .experience-embed iframe{height:100%!important;min-height:0!important;max-height:none!important;border-radius:0!important}
-@media(max-width:700px){
- .core-cards-section .grid-2,#customSection .grid-2{grid-template-columns:1fr;gap:14px}
- .core-cards-section .card,#customSection .card{padding:20px}
- .core-cards-section .card h3,#customSection .card h3{font-size:1.2rem}
- #customSection>.section>.intro{margin-bottom:22px}
- .experience-player-shell .player-toolbar{font-size:.9rem}
- .experience-player-shell .player-fullscreen{font-size:.86rem;padding:8px 12px}
- #corePlayerShell .experience-embed iframe,
- #journeyPlayerShell .experience-embed iframe{height:min(58vh,490px);min-height:360px}
- .journey-unified .affirmation-words{padding:14px 17px}
-}
-</style><style id="innerdivine-player-fit-v4">
-/* More balanced Core and 30-Day player proportions; no separate fullscreen heading row. */
-#corePlayerShell.experience-player-shell,
-#journeyPlayerShell.experience-player-shell {
-  position:relative;
-  width:100%;
-  max-width:870px;
-  margin:0 auto 6px;
-}
-#corePlayerShell .experience-embed,
-#journeyPlayerShell .experience-embed {
-  position:relative;
-  width:100%;
-  border-radius:18px;
-  overflow:hidden;
-}
-#corePlayerShell .experience-embed iframe,
-#journeyPlayerShell .experience-embed iframe{
-  display:block;
-  width:100%;
-  height:clamp(440px,59vh,535px);
-  min-height:0;
-  border:0;
-  border-radius:18px;
-  zoom:normal;
-}
-#corePlayerShell>.player-fullscreen,
-#journeyPlayerShell>.player-fullscreen {
-  position:absolute;
-  z-index:5;
-  top:12px;
-  right:12px;
-  width:42px;
-  height:42px;
-  padding:0;
-  display:grid;
-  place-items:center;
-  background:rgba(18,24,37,.85);
-  color:#f1d69c;
-  border:1px solid rgba(222,192,139,.55);
-  border-radius:11px;
-  font:500 1.45rem/1 Arial,Helvetica,sans-serif;
-  cursor:pointer;
-  box-shadow:0 3px 12px rgba(0,0,0,.18);
-}
-#corePlayerShell>.player-fullscreen:hover,
-#journeyPlayerShell>.player-fullscreen:hover{background:rgba(57,42,59,.96)}
-#corePlayerShell>.player-fullscreen:focus-visible,
-#journeyPlayerShell>.player-fullscreen:focus-visible{outline:3px solid #bf9648;outline-offset:3px}
-#corePlayerShell:fullscreen,
-#journeyPlayerShell:fullscreen,
-#corePlayerShell:-webkit-full-screen,
-#journeyPlayerShell:-webkit-full-screen{
-  display:flex;
-  flex-direction:column;
-  max-width:none;
-  width:100vw;
-  height:100vh;
-  padding:0;
-  border-radius:0;
-  background:#0e1523;
-}
-#corePlayerShell:fullscreen .experience-embed,
-#journeyPlayerShell:fullscreen .experience-embed,
-#corePlayerShell:-webkit-full-screen .experience-embed,
-#journeyPlayerShell:-webkit-full-screen .experience-embed{
-  flex:1;
-  min-height:0;
-  border-radius:0;
-}
-#corePlayerShell:fullscreen .experience-embed iframe,
-#journeyPlayerShell:fullscreen .experience-embed iframe,
-#corePlayerShell:-webkit-full-screen .experience-embed iframe,
-#journeyPlayerShell:-webkit-full-screen .experience-embed iframe{
-  height:100%!important;
-  max-height:none!important;
-  min-height:0!important;
-  border-radius:0;
-}
-#corePlayerShell:fullscreen>.player-fullscreen,
-#journeyPlayerShell:fullscreen>.player-fullscreen,
-#corePlayerShell:-webkit-full-screen>.player-fullscreen,
-#journeyPlayerShell:-webkit-full-screen>.player-fullscreen{
-  background:rgba(18,24,37,.9);
-  color:#f1d69c;
-}
-@media(max-width:700px){
- #corePlayerShell .experience-embed iframe,
- #journeyPlayerShell .experience-embed iframe{
-   height:clamp(370px,58vh,480px);
- }
- #corePlayerShell>.player-fullscreen,
- #journeyPlayerShell>.player-fullscreen{
-   top:8px;right:8px;width:39px;height:39px;
- }
-}
-</style><style id="core-practice-guide-style">
-/* Compact, explanatory-only guide. All interaction remains in the original player. */
-#corePracticeGuide{max-width:870px;margin:4px auto 18px;color:#593e57}
-#corePracticeGuide .core-guide-lead{font:italic 400 1.05rem/1.4 Georgia,"Times New Roman",serif;margin:0 0 11px;text-align:center;color:#71566b}
-#corePracticeGuide .core-guide-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-#corePracticeGuide .core-guide-choice{display:flex;align-items:flex-start;gap:11px;min-width:0;padding:13px 15px;background:#fffaf5;border:1px solid #e4d5ca;border-radius:15px}
-#corePracticeGuide .core-guide-icon{display:grid;place-items:center;flex:0 0 33px;height:33px;border-radius:50%;background:#f4eadb;color:#aa833b;font:400 1.4rem/1 Georgia,"Times New Roman",serif}
-#corePracticeGuide .core-guide-choice strong{display:block;font:600 1.05rem/1.3 Georgia,"Times New Roman",serif;color:#674661}
-#corePracticeGuide .core-guide-choice p{font:400 .91rem/1.4 Georgia,"Times New Roman",serif;margin:3px 0 0;color:#6f626c}
-#corePracticeGuide .core-guide-steps{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:12px 0 0;text-align:center;font:400 .9rem/1.5 Georgia,"Times New Roman",serif;color:#6a5869}
-#corePracticeGuide .core-guide-steps strong{font-weight:700;color:#684b63;margin-right:7px}
-#corePracticeGuide .core-guide-arrow{color:#b58f4d;font-weight:700}
-@media(max-width:670px){
- #corePracticeGuide .core-guide-choices{grid-template-columns:1fr;gap:9px}
- #corePracticeGuide .core-guide-choice{padding:11px 13px}
- #corePracticeGuide .core-guide-steps{gap:5px 7px;font-size:.84rem}
- #corePracticeGuide .core-guide-steps strong{flex-basis:100%;margin-right:0}
-}
-</style><link rel="stylesheet" href="affirmations-extras.css?v=20261201-custom1"><style id="innerdivine-matching-practice-headings">
-/* Shared typography for Core, 30-Day Journey and Custom Affirmation Library.
-   Keep the existing Core player and day controls unchanged. */
-#coreSection .core-overall-section .document-boundary>h2,
-#journeySection #journeyDayTitle,
-#customSection>.section>h2{
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:clamp(1.8rem,3vw,2.5rem);
-  font-style:italic;
-  font-weight:500;
-  line-height:1.2;
-  letter-spacing:normal;
-  color:#5d4056;
-}
-#customSection>.section>h2{text-align:center;margin:0 auto 15px}
-#journeySection .day-header{position:relative;display:flex;justify-content:center;align-items:center;text-align:center;min-height:75px;padding:0 110px;margin:0 0 13px}
-#journeySection .day-header>div{width:100%}
-#journeySection .day-header h2{margin:0 auto;text-align:center}
-#journeySection .day-header #journeyNext{position:absolute;right:0;top:50%;transform:translateY(-50%)}
-@media(max-width:650px){#journeySection .day-header{padding:0;flex-direction:column;gap:12px}#journeySection .day-header #journeyNext{position:static;transform:none}}
-#journeySection .day-rail h3{
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:1.38rem;
-  font-style:italic;
-  font-weight:600;
-  line-height:1.3;
-}
-#customSection .card h3{
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:1.35rem;
-  font-style:italic;
-  font-weight:600;
-  line-height:1.3;
-}
-#customSection .card p,
-#customSection>.section>.intro,
-#journeySection .affirmation-words p{
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:1.07rem;
-  font-weight:400;
-  line-height:1.63;
-}
-#journeySection .day-grid button{
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:.98rem;
-  line-height:1.35;
-}
-#journeySection .day-content>.document-om,
-#customSection>.section>.document-om{
-  display:block;
-  margin:0 auto 11px;
-  color:#bf8834;
-  text-align:center;
-  font-size:2rem;
-  font-weight:400;
-  line-height:1.1;
-}
-@media(max-width:700px){
-  #customSection .card h3{font-size:1.26rem}
-  #journeySection .day-grid button{font-size:.94rem}
-}
-</style><style id="core-practice-sidebar-layout">
-.affirmations-hero{padding:25px 18px 24px;text-align:center}
-.affirmations-hero h1{font-size:clamp(2rem,4vw,3.3rem);line-height:1.15}
-.affirmations-hero .subtitle{max-width:800px;margin:9px auto 0;font-size:1.06rem;line-height:1.55}
-.affirmations-hero .theme-line{margin:6px auto 0}
+  <main>
+    <section id="practice" class="section core-overall-section" aria-labelledby="practiceHeading">
+      <div class="document-boundary">
+        <div class="document-om" aria-hidden="true">ॐ</div>
+        <h2 id="practiceHeading">Core Affirmations</h2>
+        <p id="practiceSubtitle" class="document-invitation">Connecting with the Divine around us</p>
 
-/* Guide alongside the original player; the iframe and its controls stay untouched. */
-#coreSection .core-practice-row{display:grid;grid-template-columns:minmax(255px,300px) minmax(0,1fr);gap:20px;align-items:start;margin:20px auto 6px;max-width:1400px}
-#coreSection #corePracticeGuide{min-width:0;margin:0;position:sticky;top:140px;padding:21px 18px;border:1px solid #e6d7cb;border-radius:19px;background:#fffaf5}
-#coreSection #corePracticeGuide .core-guide-lead{font-size:1.3rem;line-height:1.35;text-align:left;margin:0 0 17px}
-#coreSection #corePracticeGuide .core-guide-choices{grid-template-columns:1fr;gap:12px}
-#coreSection #corePracticeGuide .core-guide-choice{padding:13px 10px}
-#coreSection #corePracticeGuide .core-guide-choice strong{font-size:1.15rem}
-#coreSection #corePracticeGuide .core-guide-choice p{font-size:.96rem;line-height:1.5}
-#coreSection #corePracticeGuide .core-guide-steps{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:9px;margin-top:20px;line-height:1.4}
-#coreSection #corePracticeGuide .core-guide-steps strong{font-size:1.1rem}
-#coreSection #corePracticeGuide .core-guide-arrow{display:none}
-#coreSection #corePracticeGuide .core-guide-steps span:not(.core-guide-arrow){display:block;padding-left:14px;border-left:2px solid #c3a067}
-#coreSection #corePlayerShell{width:100%;max-width:none;min-width:0;margin:0}
-@media(max-width:1000px){
- #coreSection .core-practice-row{grid-template-columns:1fr}
- #coreSection #corePracticeGuide{position:static;padding:16px}
- #coreSection #corePracticeGuide .core-guide-lead{text-align:center}
- #coreSection #corePracticeGuide .core-guide-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
- #coreSection #corePracticeGuide .core-guide-steps{flex-direction:row;justify-content:center;align-items:center;flex-wrap:wrap}
- #coreSection #corePracticeGuide .core-guide-arrow{display:inline}
- #coreSection #corePracticeGuide .core-guide-steps span:not(.core-guide-arrow){border:0;padding:0}
-}
-@media(max-width:650px){
- #coreSection #corePracticeGuide .core-guide-choices{grid-template-columns:1fr}
- #coreSection #corePracticeGuide .core-guide-steps{justify-content:flex-start}
-}
-</style><style id="four-visible-practice-tabs">
-/* Keep all four practice tabs visible without horizontal clipping. */
-#affirmationTabs.mode-switch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch;overflow:visible}
-#affirmationTabs.mode-switch>button{width:100%;min-width:0;white-space:normal;text-align:center;line-height:1.35;padding:13px 6px 11px}
-@media(max-width:900px){#affirmationTabs.mode-switch{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}}
-@media(max-width:450px){#affirmationTabs.mode-switch>button{font-size:.9rem;padding:11px 4px 9px}}
-</style>
-<link rel="stylesheet" href="custom-affirmations-readable.css?v=20261201-underline2">
-<style id="journey-centered-reading-v2">
-/* 30-day text-only reading experience. Preserve day navigation and completion tracking. */
-#journeySection .day-content{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-height:440px;padding:clamp(22px,3vw,42px);background:linear-gradient(135deg,#fff7ef,#fffdf9 48%,#f9f1f5);border:1px solid #e5d2c9;border-radius:22px}
-#journeySection .document-om{margin:0 auto 14px}
-#journeySection .day-header{width:100%;max-width:900px;margin:0 auto 20px;position:relative;display:flex;align-items:center;justify-content:center;min-height:88px;text-align:center;padding:0 130px}
-#journeySection .day-header>div{width:100%}
-#journeySection .day-header h2{font-size:clamp(1.75rem,3vw,2.45rem);font-style:italic;line-height:1.25;margin:5px 0 0}
-#journeySection .day-header #journeyNext{position:absolute;right:0;top:50%;transform:translateY(-50%)}
-#journeySection .affirmation-words{box-sizing:border-box;width:100%;max-width:850px;min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:14px auto 22px;padding:clamp(27px,4vw,54px) clamp(22px,5vw,68px);text-align:center;border:1px solid #e7d5c6;border-top:3px solid #c39b57;border-left:1px solid #e7d5c6;border-radius:19px;background:#fffaf5;box-shadow:0 7px 20px rgba(88,60,75,.06)}
-#journeySection .affirmation-words strong{display:block;font:italic 500 clamp(.98rem,1.6vw,1.1rem)/1.3 Georgia,serif;color:#ac8344;margin:0 0 15px}
-#journeySection .affirmation-words p{width:100%;max-width:720px;margin:0;font:400 clamp(1.23rem,2.3vw,1.68rem)/1.76 Georgia,"Times New Roman",serif;color:#51394f;overflow-wrap:break-word}
-#journeySection .day-bottom{width:100%;max-width:850px;display:flex;align-items:center;justify-content:center;gap:14px;margin:8px auto 0}
-#journeySection .day-bottom .day-count{color:#866f7d}
-@media(max-width:720px){
- #journeySection .day-content{min-height:0;padding:20px 14px}
- #journeySection .day-header{min-height:0;padding:0;display:flex;flex-direction:column;gap:12px}
- #journeySection .day-header #journeyNext{position:static;transform:none}
- #journeySection .affirmation-words{min-height:170px;padding:29px 20px;margin:10px auto 19px}
- #journeySection .day-bottom{flex-direction:column;text-align:center}
-}
-</style><style id="affirmations-meaning-style">
-/* Keep every card in its own grid cell while its explanation opens.
-   Other cards stay compact without stretching to match its height. */
-.core-cards-section .grid-2,
-#customSection .grid-2{align-items:start}
-.core-cards-section .grid-2>.card,
-#customSection .grid-2>.card{min-height:0;align-self:start}
-.core-meaning{scroll-margin-top:105px}
+        <div id="playerFrame" class="player-frame" aria-label="Affirmations Practice Player">
+          <div id="playerStage" class="player-stage" role="button" tabindex="0" aria-label="Click to begin or stop practice">
+            <canvas id="particlesCanvas"></canvas>
 
-/* Short, optional explanations for all 17 affirmations; leave the original text and players untouched. */
-.core-meaning{box-sizing:border-box;width:100%;margin:13px 0 0;padding:0;border-top:1px solid #e8d7cd;color:#594356;text-align:left}
-.core-meaning summary{cursor:pointer;padding:13px 2px 7px;color:#74516d;font:600 .98rem/1.45 Georgia,"Times New Roman",serif}
-.core-meaning summary:hover{text-decoration:underline;text-decoration-color:#c39b57;text-underline-offset:4px}
-.core-meaning summary:focus-visible{outline:2px solid #b58b3d;outline-offset:3px}
-.core-meaning .core-meaning-body{padding:4px 2px 12px}
-.core-meaning .core-meaning-plain{margin:4px 0 13px!important;color:#533e50;font:400 .98rem/1.55 Georgia,"Times New Roman",serif!important}
-.core-meaning dl{display:grid;gap:10px;margin:0;padding:0}
-.core-meaning dl>div{padding:0 0 9px;border-bottom:1px solid #eadfd6}
-.core-meaning dt{margin:0 0 2px;color:#73526b;font:600 .95rem/1.4 Georgia,"Times New Roman",serif}
-.core-meaning dd{margin:0;color:#665564;font:400 .94rem/1.53 Georgia,"Times New Roman",serif}
-#journeyMeaning{box-sizing:border-box;width:100%;max-width:850px;margin:0 auto 15px}
-#journeyMeaning[hidden]{display:none}
-#journeyMeaning .core-meaning{margin-top:0;padding:0 14px 8px;border:1px solid #e7d5c6;border-radius:13px;background:#fffaf5}
-#journeyMeaning .core-meaning summary{padding:13px 3px}
-/* Personalized examples also expand inside the original card and column. */
-#personalizedExamples .template-grid{align-items:start}
-#personalizedExamples .template-grid>.template-card{align-self:start;min-height:0}
-#personalizedExamples .template-card>.core-meaning{margin:10px 0 17px}
-#personalizedExamples .template-card>.core-meaning .core-meaning-plain{padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
-#personalizedExamples .template-card>.core-meaning summary{padding:11px 2px 8px}
-#personalizedExamples .template-card>.core-meaning dl{margin-bottom:5px}
-</style>
-<style id="innerdivine-self-reflection-style">
-#selfSection[hidden]{display:none!important}
-#affirmationTabs.mode-switch{grid-template-columns:repeat(3,minmax(0,1fr))}
-#selfSection .section{padding-top:16px}
-#selfSection .self-intro{text-align:center;max-width:900px;margin:0 auto 28px}
-#selfSection h2{font:italic 500 clamp(1.7rem,3vw,2.3rem)/1.25 Georgia,"Times New Roman",serif;color:#5d4056;margin:0 auto 14px;text-align:center}
-#selfSection .self-opening{font:italic 500 clamp(1.16rem,2vw,1.45rem)/1.6 Georgia,"Times New Roman",serif;color:#5d4056}
-#selfSection .self-credit{font:400 1rem/1.55 Georgia,"Times New Roman",serif;color:#6c5868}
-#selfSection .self-credit a,#selfSection .self-more a{color:#684a64;text-decoration:underline;text-underline-offset:3px}
-#selfSection .self-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
-#selfSection .card{box-sizing:border-box;min-width:0;min-height:0;padding:24px 25px;border-radius:19px;background:#fffaf4;border:1px solid #ecdacf;overflow-wrap:break-word}
-#selfSection .self-grid .card:nth-child(4n + 2){background:#fbf0f5}
-#selfSection .self-grid .card:nth-child(4n + 3){background:#f7f5e9}
-#selfSection .card h3{font:italic 600 1.35rem/1.3 Georgia,"Times New Roman",serif;color:#76536d;margin:0 0 12px}
-#selfSection .card p,#selfSection .card li{font:400 1.12rem/1.7 Georgia,"Times New Roman",serif;color:#51394f}
-#selfSection .card p:last-child{margin-bottom:0}
-#selfSection .self-more{max-width:960px;margin:28px auto 0}
-#selfSection .self-more .card{margin-top:18px}
-#selfSection .sankalpa{text-align:center;background:#fcf5f5}
-#selfSection .sankalpa p{margin:0 0 14px}
-#selfSection .sankalpa .sankalpa-mantra{font-size:1.35rem;line-height:1.7}
-@media(max-width:700px){#selfSection .self-grid{grid-template-columns:1fr;gap:14px}#selfSection .card{padding:20px}#selfSection .self-intro{margin-bottom:20px}}
-</style>
-<style id="affirmation-reader-styles">
-/* One reading interface for all three existing affirmation libraries. */
-[data-affirmation-library][hidden],.affirmation-reader[hidden]{display:none!important}
-.affirmation-view-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 16px;padding:0;flex-wrap:wrap}
-.affirmation-view-count{color:#765b70;font:500 1rem/1.45 Georgia,"Times New Roman",serif}
-.affirmation-view-options{display:inline-flex;align-items:stretch;gap:4px;background:#fffaf5;border:1px solid #e2d0d8;border-radius:12px;padding:4px}
-.affirmation-view-options button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:9px 17px;border:1px solid transparent;border-radius:8px;background:transparent;color:#684a64;font:600 1rem/1.2 Georgia,"Times New Roman",serif;cursor:pointer;white-space:nowrap}
-.affirmation-view-options button[aria-pressed="true"]{background:#76536d;border-color:#76536d;color:#fff}
-.affirmation-view-options button:not([aria-pressed="true"]):hover{background:#f6eaf0}
-.affirmation-view-options button:focus-visible,.affirmation-reader-rail button:focus-visible,.affirmation-reader-select select:focus-visible{outline:2px solid #a77b30;outline-offset:2px}
-.affirmation-reader{display:grid;grid-template-columns:minmax(230px,24%) minmax(0,1fr);align-items:start;gap:clamp(16px,1.7vw,26px)}
-.affirmation-reader-rail{display:flex;flex-direction:column;gap:5px;max-height:clamp(320px,65vh,550px);overflow:auto;overscroll-behavior:contain;background:linear-gradient(155deg,#fffaf5,#f8efec);border:1px solid #e2d0d5;border-radius:18px;padding:13px;min-width:0}
-.affirmation-reader-rail button{appearance:none;display:block;width:100%;min-height:48px;flex-shrink:0;padding:13px 15px;border:1px solid #dfcdd5;border-radius:10px;background:#fffaf5;color:#60445b;text-align:left;font:500 1.06rem/1.4 Georgia,"Times New Roman",serif;overflow-wrap:anywhere;cursor:pointer}
-.affirmation-reader-rail button[aria-pressed="true"]{background:#f2e3ed;border-color:#bba0b2;box-shadow:inset 3px 0 #9b7290;color:#51334f;font-weight:700}
-.affirmation-reader-rail button:not([aria-pressed="true"]):hover{background:#fbf0f5}
-.affirmation-reader-details{box-sizing:border-box;min-width:0;min-height:325px;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:18px;padding:clamp(20px,2.8vw,40px);border:1px solid #dfcdd5;border-top:4px solid #af8b9f;border-radius:20px;background:#fffaf5;text-align:center;box-shadow:0 5px 16px rgba(85,60,76,.045)}
-.affirmation-reader-details .affirmation-reader-om{display:block;color:#ad4834;font:400 clamp(2.1rem,3vw,2.6rem)/1.15 "Noto Sans Devanagari",Georgia,serif;text-align:center;margin:0}
-.affirmation-reader-details .affirmation-reader-emphasis{display:inline;color:#8f6527;background:#f6edda;text-decoration:underline;text-decoration-color:#b28a45;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-skip-ink:auto;font:inherit}
-.affirmation-reader .affirmation-reader-details h3{margin:0;color:#5d4056;font:italic 500 clamp(1.65rem,2.65vw,2.25rem)/1.3 Georgia,"Times New Roman",serif;overflow-wrap:anywhere}
-.affirmation-reader .affirmation-reader-details p{box-sizing:border-box;width:100%;max-width:1000px;margin:0;padding:clamp(24px,3vw,45px) clamp(18px,3.3vw,48px);border:1px solid #e4d2c2;border-top:4px solid #c69b51;border-radius:19px;background:#fcf8f0;color:#51394f;font:400 clamp(1.25rem,1.9vw,1.6rem)/1.8 Georgia,"Times New Roman",serif;overflow-wrap:anywhere}
-.affirmation-reader-select{display:none}
-@media(max-width:720px){
- .affirmation-reader{grid-template-columns:minmax(0,1fr);gap:14px}
- .affirmation-reader-rail{display:none}
- .affirmation-reader-select{display:block;color:#684a64;font:600 1rem/1.4 Georgia,"Times New Roman",serif}
- .affirmation-reader-select select{box-sizing:border-box;display:block;width:100%;margin:6px 0 0;min-height:48px;padding:10px 36px 10px 12px;border:1px solid #bba0b2;border-radius:10px;background:#fffaf5;color:#51394f;font:500 1.04rem/1.45 Georgia,"Times New Roman",serif}
- .affirmation-reader-details{min-height:0;padding:22px 15px;gap:14px}
- .affirmation-reader .affirmation-reader-details p{padding:23px 16px;font-size:1.18rem;line-height:1.75;border-radius:14px}
- .affirmation-view-toolbar{gap:8px}
- .affirmation-view-options button{padding:8px 12px}
-}
-</style>
-<style id="affirmation-inspiration-style">
-p.affirmation-inspiration{max-width:780px;margin:4px auto 18px;text-align:center;color:#6c5868;font:italic 400 1rem/1.55 Georgia,"Times New Roman",serif}
-p.affirmation-inspiration a{color:#684a64;text-decoration:underline;text-underline-offset:3px}
-p.affirmation-inspiration a:hover{color:#51334f}
-p.affirmation-inspiration a:focus-visible{outline:2px solid #b58b3d;outline-offset:3px}
-</style>
-</head><body>
-<nav class="site-nav" aria-label="Main navigation">
-<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">❀</span><span><strong>INNER DIVINE</strong><small>Connecting to My Higher Self</small></span></a>
-<a href="index.html">Home</a>
-<a href="affirmations.html#core" class="active" aria-current="page">Daily Practice</a>
-<a href="custom-affirmations.html">Personalized Affirmations</a>
-<a href="about.html">About</a>
-<a href="connect.html">Connect</a>
-</nav>
-<header class="hero affirmations-hero"><p class="eyebrow">Inner Divine</p><h1>Daily Practice</h1><p class="theme-line">Connecting to My Higher Self</p><p class="subtitle">A space to nurture awareness, gratitude, loving thoughts, and purposeful actions through reflection and daily practice.</p></header>
-<main><div class="mode-switch" id="affirmationTabs" role="tablist" aria-label="Choose affirmation practice"><button id="coreMode" type="button" role="tab" aria-selected="true" aria-controls="coreSection">Core Affirmations</button><button id="journeyMode" hidden style="display:none" type="button" role="tab" aria-selected="false" aria-controls="journeySection">30-Day Journey</button><button id="customMode" type="button" role="tab" aria-selected="false" aria-controls="customSection">Custom Affirmations</button><button id="selfMode" type="button" role="tab" aria-selected="false" aria-controls="selfSection">Self-Affirmations</button></div><section class="journey-unified" id="journeySection" role="tabpanel" aria-labelledby="journeyMode" hidden><aside class="day-rail"><h3>30-Day Journey</h3><div class="day-count" id="journeyCount"></div><div class="day-progress"><div id="journeyProgress"></div></div><div class="day-grid" id="journeyDayGrid"></div><div class="day-rail-controls"><button id="journeyShuffle" type="button">Reshuffle</button><button id="journeyReset" type="button">Reset</button></div></aside><div class="day-content"><div class="document-om" aria-hidden="true">ॐ</div><div class="day-header"><div><p id="journeyDayLabel">Day 1 of 30</p><h2 id="journeyDayTitle">Divine Alignment</h2></div><button id="journeyNext" type="button">Next Day →</button></div><div class="affirmation-words"><strong>Words for today</strong><p id="journeyWords"></p></div><div id="journeyMeaning" aria-label="Explanation of today's affirmation"></div><div class="day-bottom"><button id="journeyComplete" type="button">Mark today complete</button><span class="day-count">Progress is saved in this browser</span></div></div></section>
-<div id="coreSection" role="tabpanel" aria-labelledby="coreMode">
-<section class="section core-overall-section"><div class="document-boundary"><div class="document-om">ॐ</div><h2>Core Affirmations</h2>
-<p class="affirmation-inspiration">Inspired by the lived experience of <a href="about.html#preamble">Surinder Batra</a></p>
-<div class="core-practice-row">
-<div class="core-practice-guide" id="corePracticeGuide" aria-label="How to use the Core Affirmations player">
-  <p class="core-guide-lead">Choose how you would like to practice today.</p>
-  <div class="core-guide-choices">
-    <div class="core-guide-choice"><span class="core-guide-icon" aria-hidden="true">✧</span><div><strong>All Seven</strong><p>Listen to the complete sequence of seven Core Affirmations.</p></div></div>
-    <div class="core-guide-choice"><span class="core-guide-icon" aria-hidden="true">↻</span><div><strong>Focus on One</strong><p>Choose any affirmation and repeat it as many times as you wish.</p></div></div>
-  </div>
-  <p class="core-guide-steps"><strong>How to begin</strong><span>Open Settings</span><span class="core-guide-arrow" aria-hidden="true">→</span><span>Choose affirmation &amp; repetitions</span><span class="core-guide-arrow" aria-hidden="true">→</span><span>Touch to begin</span></p>
-</div>
-<div class="experience-player-shell" id="corePlayerShell"><button type="button" class="player-fullscreen" data-target="corePlayerShell" aria-label="Open Core player in full screen" title="Full screen">⛶</button><div class="experience-embed" aria-label="Original Affirmations Experience player"><iframe src="affirmations-experience.html" title="Affirmations Experience — original interactive practice player" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="eager"></iframe></div></div>
-</div><!-- /core-practice-row -->
-<div class="practice-layout"><div class="video-wrap"><video id="coreAllVideo" playsinline preload="metadata" controls poster="videos/posters/core_continuous_clean_v2.jpg?v=df270a9" src="videos/core_continuous_clean_v2.mp4?v=df270a9" aria-label="Continuous Core Affirmations with synchronized spoken words"></video><p class="video-note">The complete continuous Core recording with synchronized words and its original background music.</p></div>
-<aside class="practice-panel" aria-label="Daily practice player"><div class="panel-head"><span class="panel-lotus" aria-hidden="true">❀</span><div><h3>Practice Player</h3><p>Listen, repeat, and make it a daily practice.</p></div></div>
-<div class="action-row"><button id="coreAllPlay" type="button">▶ Begin Practice</button><button id="coreAllStop" type="button" disabled>■ Stop</button><button id="coreFullScreen" type="button">⛶ Full Screen</button></div>
-<div class="player-controls"><label for="coreAllRepeat">Repeat complete practice</label><select id="coreAllRepeat" aria-label="Repeat complete Core practice"><option value="1">1×</option><option value="2">2×</option><option value="3">3×</option><option value="5">5×</option><option value="loop">Loop continuously</option></select></div>
-<details class="player-settings" open><summary>⚙ Practice Settings</summary><div class="settings-body">
-<div class="setting-label"><span>How to listen</span><p class="player-note">The full Core practice plays as one continuous recording. Select how many times to repeat it above.</p></div>
-<div class="setting-label"><label for="coreSilence"><span>Silence between repetitions: <output id="coreSilenceValue">0 seconds</output></span></label><div class="slider-line"><input id="coreSilence" type="range" min="0" max="20" step="1" value="0"></div></div>
-<div class="setting-label"><label for="coreVolume"><span>Playback volume: <output id="coreVolumeValue">100%</output></span></label><div class="slider-line"><input id="coreVolume" type="range" min="0" max="100" value="100"></div></div>
-<p class="player-note">Background music is already part of the original video. Separate soundscape choices require separate audio recordings.</p>
-</div></details><p class="play-status" id="coreStatus" role="status" aria-live="polite">Ready for your morning practice.</p>
-</aside></div></div></section>
-<section class="section core-cards-section"><p class="page-kicker">Core 1–7</p><h2>Core Affirmations 1–7</h2><div class="grid-2" id="coreAffirmationCards" data-affirmation-library="core" aria-label="Core affirmations"><article class="card"><span class="core-number">1</span><h3>Divine Alignment</h3><p>I am grateful to you for the divine grace and conscious awareness that align my daily choices, words, and actions with my highest spiritual purpose.</p></article><article class="card"><span class="core-number">2</span><h3>An Instrument of Love</h3><p>I am grateful to you for making me an instrument of your love and grace to all the kind, caring, and loving souls you have surrounded me with.</p></article><article class="card"><span class="core-number">3</span><h3>A Channel of Grace</h3><p>I am grateful to you for making me your channel to stream your love and blessings to everyone around me.</p></article><article class="card"><span class="core-number">4</span><h3>Healthy Body, Loving Mind</h3><p>I am grateful to you for the gift of this healthy resilient body; a pure loving mind always aware that we are all connected; and an eye that sees the divinity and serenity in everyone around me.</p></article><article class="card"><span class="core-number">5</span><h3>Pure Thoughts, Sweet Words, Selfless Deeds</h3><p>I am grateful to you for shaping me such that my thoughts are always pure and loving; my words are always sweet, polite and respectful; and my deeds are always selfless and noble.</p></article><article class="card"><span class="core-number">6</span><h3>Love, Dignity &amp; Respect</h3><p>I am grateful to you for shaping me such that I respond to everyone with love, dignity, and respect.</p></article><article class="card"><span class="core-number">7</span><h3>Radiating Love &amp; Blessings</h3><p>I am grateful to you for bestowing upon me the ability to radiate love and blessings to everyone I think about and/or interact with.</p></article></div>
-</section></div>
-<div id="customSection" role="tabpanel" aria-labelledby="customMode" hidden>
-<section class="section">
-<div class="document-om" aria-hidden="true">ॐ</div>
-<p class="page-kicker">Shared custom set</p>
-<h2>Custom Affirmation Library</h2>
-<p class="affirmation-inspiration">Inspired by the lived experience of <a href="about.html#preamble">Surinder Batra</a></p>
-<p class="intro">These ten custom affirmations complement the seven Core Affirmations. Explore the words below for specific situations, relationships, or qualities you wish to nurture.</p>
+            <div class="stage-hud-top">
+              <div class="stage-status-chip">
+                <span class="stage-dot" aria-hidden="true"></span>
+                <span id="stageChip">Core 1 of 7</span>
+              </div>
+              <button id="fullscreenBtn" class="fullscreen-btn" type="button" aria-label="Toggle full screen" title="Full screen">⛶</button>
+            </div>
 
-<div class="grid-2" id="customAffirmationCards" data-affirmation-library="custom" aria-label="Custom affirmations"><article class="card"><span class="core-number">8</span><h3>Connected to the Divine</h3><p>With your love and grace, I am aware that I am a pure, loving, calm, peaceful, powerful soul always connected to the divine.</p></article><article class="card"><span class="core-number">9</span><h3>Surrounded by Loving Souls</h3><p>I am grateful to you for surrounding me with very kind, caring, and loving souls.</p></article><article class="card"><span class="core-number">10</span><h3>Inner Connection &amp; Serenity</h3><p>As I engage more with God loving people, I feel more connected with my inner self, and more aware of the serenity and divinity of those around me.</p></article><article class="card"><span class="core-number">11</span><h3>Love, Dignity &amp; Respect</h3><p>I am grateful to you for making me respond to everyone with love, dignity, and respect.</p></article><article class="card"><span class="core-number">12</span><h3>Healthy Relationships</h3><p>I am grateful to you for making me physically and mentally healthy and all my relations are mutually loving and respectful.</p></article><article class="card"><span class="core-number">13</span><h3>Radiating Love</h3><p>I radiate love and blessings to everyone I think of or interact with.</p></article><article class="card"><span class="core-number">14</span><h3>Recognizing Virtues &amp; Joy</h3><p>I am grateful for your giving me the insight to recognize the virtues in those around me, and share with them how I think of them; I feel very joyful.</p></article><article class="card"><span class="core-number">15</span><h3>Joy Through Connection</h3><p>Connecting with people and learning something from each other also enhances my happiness.</p></article><article class="card"><span class="core-number">16</span><h3>Healthy Body, Creative Mind</h3><p>I am grateful to you for bestowing upon me the gift of a healthy resilient human body, a constructive creative loving mind.</p></article><article class="card"><span class="core-number">17</span><h3>Restful Sleep</h3><p>I am grateful to you for bestowing upon me the gift of restful, rejuvenating sleep every night so that I can wake up well rested, calm, and vibrant every morning to enjoy the experiences of your magnificent creation.</p></article></div>
-</section>
-</div>
-<section id="selfSection" role="tabpanel" aria-labelledby="selfMode" hidden>
-<section class="section" aria-labelledby="self-heading">
-<div class="document-om" aria-hidden="true">ॐ</div>
-<div class="self-intro">
-<h2 id="self-heading">Self-reflections to honor myself and my soul</h2>
-<p class="self-opening">I am the true reflection of the divine and I honor the divine within me</p>
-<p class="self-credit">Shared by <a href="about.html#dr-jayarajan">Dr. Jayarajan · Kerala Ayurveda Academy</a></p>
-</div>
-<div class="grid-2 self-grid" id="selfAffirmationCards" data-affirmation-library="self" aria-label="Self-affirmations">
-<article class="card"><h3>I honor my journey.</h3><p>I acknowledge every experience, every struggle, every sacrifice, and every blessing that has shaped who I am today. I embrace my journey with gratitude, without judgment or regret.</p></article>
-<article class="card"><h3>I honor the divine within me.</h3><p>Beyond my name, identity, relationships, and worldly roles, I am an expression of universal consciousness. I bow to that sacred presence within myself.</p></article>
-<article class="card"><h3>I honor the healer within me.</h3><p>As I dedicate myself to the healing and well-being of others, I recognize that my own body, mind, and soul deserve the same compassion, nourishment, and care.</p></article>
-<article class="card"><h3>I honor my imperfections.</h3><p>I give myself permission to be human, to make mistakes, to feel vulnerable, and to continue learning. I do not need to be perfect to be at peace with myself.</p></article>
-<article class="card"><h3>I honor my inner silence.</h3><p>Beyond the noise of responsibilities, expectations, and ambitions, there is a sacred space within me. I allow myself to rest in that silence.</p></article>
-<article class="card"><h3>I honor my Dharma.</h3><p>I am grateful for the opportunity to serve. I shall pursue my purpose with sincerity and dedication, without becoming attached to the fruits of my actions.</p></article>
-<article class="card"><h3>I honor my boundaries.</h3><p>I can be compassionate without carrying everyone's burdens. I can serve others without abandoning myself. I give myself permission to rest, rejuvenate, and simply be.</p></article>
-<article class="card"><h3>I honor the wisdom of my soul.</h3><p>I trust the deeper intelligence that guides my journey. I recognize that not everything needs to be controlled, understood, or resolved immediately.</p></article>
-<article class="card"><h3>I honor my evolution.</h3><p>I release the need to remain who I have always been. I welcome new dimensions of myself with openness, courage, and curiosity.</p></article>
-<article class="card"><h3>I honor my existence beyond my accomplishments.</h3><p>My worth is not determined by my achievements, positions, recognition, or what I do for others. I am worthy simply because I exist.</p></article>
-</div>
-<div class="self-more">
-<section class="card sankalpa" aria-labelledby="self-sankalpa-heading"><h3 id="self-sankalpa-heading">My daily Sankalpa</h3>
-<p>I honor the life that flows through me.<br>I honor the body that carries me.<br>I honor the mind that enables me to learn and grow.<br>I honor the heart that allows me to love and serve.<br>I honor the soul that illuminates my journey.</p>
-<p>I release what no longer serves my higher purpose.<br>I embrace myself with compassion, gratitude, and acceptance.<br>I shall serve without losing myself, love without fear, and live with awareness.</p>
-<p>I am not merely what I do.<br>I am the consciousness through which life expresses itself.</p>
-<p>I bow to the divine within me.</p>
-<p class="sankalpa-mantra"><span lang="sa-Deva">ॐ अहं ब्रह्मास्मि</span><br>Om Aham Brahmāsmi</p>
-<p>I am Brahman — my deepest Self is not separate from the infinite reality.</p>
-<p>May I live with purpose, serve with compassion, and rest in the peace of my own being.</p>
-<p>Om Shanti Shanti Shantiḥ.</p>
-</section>
-</div>
-</section>
-</section>
-</main><footer class="footer">Inner Divine • Daily Practice
-</footer>
-<script>
-const AFFIRMATION_POOL=[{"title":"Divine Alignment","affirmation":"I am grateful to you for the divine grace and conscious awareness that align my daily choices, words, and actions with my highest spiritual purpose.","sourceTitle":"Core Affirmations · Divine Alignment","start":0,"end":18.944,"phrases":["I am grateful to you","for the divine grace","and conscious awareness","that align my daily choices,","words, and actions","with my highest","spiritual purpose."],"times":[[0,2.093],[2.093,4.29],[4.29,6.844],[6.844,10.679],[10.679,12.24],[12.24,13.913],[13.913,17.5]],"audio":"morning-affirmations.m4a","video":"videos/core_01_final.mp4","coreIndex":1,"clipDuration":17.5},{"title":"An Instrument of Love","affirmation":"I am grateful to you for making me an instrument of your love and grace to all the kind, caring, and loving souls you have surrounded me with.","sourceTitle":"Core Affirmations · An Instrument of Love","start":22.694,"end":37.069,"phrases":["I am grateful to you","for making me an instrument","of your love and grace","to all the kind, caring,","and loving souls","you have surrounded me with."],"times":[[0,2.031],[2.031,4.563],[4.563,7.704],[7.704,10.058],[10.058,12.609],[12.609,15.215]],"audio":"morning-affirmations.m4a","video":"videos/core_02_final.mp4","coreIndex":2,"clipDuration":15.215},{"title":"A Channel of Grace","affirmation":"I am grateful to you for making me your channel to stream your love and blessings to everyone around me.","sourceTitle":"Core Affirmations · A Channel of Grace","start":40.58,"end":55.734,"phrases":["I am grateful to you","for making me your channel","to stream your love","and blessings","to everyone around me."],"times":[[0,3.158],[3.158,4.686],[4.686,6.826],[6.826,12.887],[12.887,15.95]],"audio":"morning-affirmations.m4a","video":"videos/core_03_final.mp4","coreIndex":3,"clipDuration":15.95},{"title":"Healthy Body, Loving Mind","affirmation":"I am grateful to you for the gift of this healthy resilient body; a pure loving mind always aware that we are all connected; and an eye that sees the divinity and serenity in everyone around me.","sourceTitle":"Core Affirmations · Healthy Body, Loving Mind","start":59.982,"end":82.975,"phrases":["I am grateful to you","for the gift of this","healthy resilient body;","a pure loving mind","always aware that we are all connected;","and an eye that sees","the divinity and serenity","in everyone around me."],"times":[[0,3.824],[3.824,7.835],[7.835,10.498],[10.498,12.631],[12.631,15.268],[15.268,19.167],[19.167,21.113],[21.113,23.815]],"audio":"morning-affirmations.m4a","video":"videos/core_04_final.mp4","coreIndex":4,"clipDuration":23.815},{"title":"Pure Thoughts, Sweet Words, Selfless Deeds","affirmation":"I am grateful to you for shaping me such that my thoughts are always pure and loving; my words are always sweet, polite and respectful; and my deeds are always selfless and noble.","sourceTitle":"Core Affirmations · Pure Thoughts, Sweet Words, Selfless Deeds","start":85.942,"end":106.438,"phrases":["I am grateful to you","for shaping me such that","my thoughts are always pure and loving;","my words are always sweet,","polite and respectful;","and my deeds are always","selfless and noble."],"times":[[0,1.978],[1.978,3.955],[3.955,8.385],[8.385,10.31],[10.31,12.458],[12.458,15.434],[15.434,19.245]],"audio":"morning-affirmations.m4a","video":"videos/core_05_final.mp4","coreIndex":5,"clipDuration":19.245},{"title":"Love, Dignity & Respect","affirmation":"I am grateful to you for shaping me such that I respond to everyone with love, dignity, and respect.","sourceTitle":"Core Affirmations · Love, Dignity & Respect","start":109.51,"end":120.425,"phrases":["I am grateful to you","for shaping me such that","I respond to everyone","with love, dignity,","and respect."],"times":[[0,2.229],[2.229,4.291],[4.291,7.172],[7.172,8.805],[8.805,11.69]],"audio":"morning-affirmations.m4a","video":"videos/core_06_final.mp4","coreIndex":6,"clipDuration":11.69},{"title":"Radiating Love & Blessings","affirmation":"I am grateful to you for bestowing upon me the ability to radiate love and blessings to everyone I think about and/or interact with.","sourceTitle":"Core Affirmations · Radiating Love & Blessings","start":121.992,"end":145.453,"phrases":["I am grateful to you","for bestowing upon me","the ability to radiate","love and blessings","to everyone I think about","and/or interact with."],"times":[[0,4.603],[4.603,10.007],[10.007,14.629],[14.629,16.338],[16.338,17.798],[17.798,22.91]],"audio":"morning-affirmations.m4a","video":"videos/core_07_final.mp4","coreIndex":7,"clipDuration":22.91},{"title":"Connected to the Divine","affirmation":"With your love and grace, I am aware that I am a pure, loving, calm, peaceful, powerful soul always connected to the divine.","sourceTitle":"Custom Affirmations · Connected to the Divine","video":null},{"title":"Surrounded by Loving Souls","affirmation":"I am grateful to you for surrounding me with very kind, caring, and loving souls.","sourceTitle":"Custom Affirmations · Surrounded by Loving Souls","video":null},{"title":"Inner Connection & Serenity","affirmation":"As I engage more with God loving people, I feel more connected with my inner self, and more aware of the serenity and divinity of those around me.","sourceTitle":"Custom Affirmations · Inner Connection & Serenity","video":null},{"title":"Love, Dignity & Respect","affirmation":"I am grateful to you for making me respond to everyone with love, dignity, and respect.","sourceTitle":"Custom Affirmations · Love, Dignity & Respect","video":null},{"title":"Healthy Relationships","affirmation":"I am grateful to you for making me physically and mentally healthy and all my relations are mutually loving and respectful.","sourceTitle":"Custom Affirmations · Healthy Relationships","video":null},{"title":"Radiating Love","affirmation":"I radiate love and blessings to everyone I think of or interact with.","sourceTitle":"Custom Affirmations · Radiating Love","video":null},{"title":"Recognizing Virtues & Joy","affirmation":"I am grateful for your giving me the insight to recognize the virtues in those around me, and share with them how I think of them; I feel very joyful.","sourceTitle":"Custom Affirmations · Recognizing Virtues & Joy","video":null},{"title":"Joy Through Connection","affirmation":"Connecting with people and learning something from each other also enhances my happiness.","sourceTitle":"Custom Affirmations · Joy Through Connection","video":null},{"title":"Healthy Body, Creative Mind","affirmation":"I am grateful to you for bestowing upon me the gift of a healthy resilient human body, a constructive creative loving mind.","sourceTitle":"Custom Affirmations · Healthy Body, Creative Mind","video":null},{"title":"Restful Sleep","affirmation":"I am grateful to you for bestowing upon me the gift of restful, rejuvenating sleep every night so that I can wake up well rested, calm, and vibrant every morning to enjoy the experiences of your magnificent creation.","sourceTitle":"Custom Affirmations · Restful Sleep","video":null}];
-(function(){
-'use strict';
-const $=id=>document.getElementById(id);
-const KEY='innerDivine30DayJourneyV2';
-const sequenceDefault=()=>Array.from({length:30},(_,i)=>i%AFFIRMATION_POOL.length);
-const shuffle=()=>{const out=[];while(out.length<30){const v=AFFIRMATION_POOL.map((_,i)=>i);for(let i=v.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[v[i],v[j]]=[v[j],v[i]];}out.push(...v);}return out.slice(0,30);};
-function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'{}');return {completed:d.completed||{},reflections:d.reflections||{},selectedDay:d.selectedDay||1,sequence:Array.isArray(d.sequence)&&d.sequence.length===30?d.sequence:sequenceDefault()};}catch(e){return {completed:{},reflections:{},selectedDay:1,sequence:sequenceDefault()};}}
-let state=load();let day=Math.max(1,Math.min(30,Number(state.selectedDay)||1));const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}};
-const journeys=Array.from({length:30},(_,i)=>({day:i+1,...AFFIRMATION_POOL[state.sequence[i]]}));
-function player(prefix){const video=$(prefix==='core'?'coreAllVideo':'journeyVideo'),play=$(prefix==='core'?'coreAllPlay':'journeyPlay'),stop=$(prefix==='core'?'coreAllStop':'journeyStop'),repeat=$(prefix==='core'?'coreAllRepeat':'journeyRepeat'),full=$(prefix==='core'?'coreFullScreen':'journeyFull'),silence=$(prefix==='core'?'coreSilence':'journeySilence'),volume=$(prefix==='core'?'coreVolume':'journeyVolume'),status=$(prefix==='core'?'coreStatus':'journeyStatus');
-let active=false,remaining=1,waiting=null;
-const say=t=>status.textContent=t;
-function cancel(){if(waiting!==null){clearTimeout(waiting);waiting=null;}}
-function reset(){cancel();active=false;remaining=1;video.pause();try{video.currentTime=0;}catch(e){}stop.disabled=true;play.textContent='▶ Begin Practice';say('Ready for your practice.');}
-function start(){if(!video.getAttribute('src')){say('There is no video for this affirmation yet.');return;}cancel();active=true;remaining=repeat.value==='loop'?Infinity:Math.max(1,Number(repeat.value)||1);video.currentTime=0;video.play().catch(()=>{active=false;say('Press the video play button to begin.');});}
-play.addEventListener('click',()=>{if(active&&!video.paused){video.pause();}else if(active&&video.paused){video.play().catch(()=>say('Please press play on the video.'));}else start();});
-stop.addEventListener('click',reset);
-video.addEventListener('play',()=>{active=true;stop.disabled=false;play.textContent='Ⅱ Pause';say('Playing affirmation.');});
-video.addEventListener('pause',()=>{if(active&&waiting===null){play.textContent='▶ Resume';say('Paused.');}});
-video.addEventListener('ended',()=>{if(!active)return;if(remaining!==Infinity)remaining--;if(remaining<=0){active=false;stop.disabled=true;play.textContent='▶ Play Again';say('Practice complete.');return;}const ms=Number(silence.value)*1000;say('Next repetition'+(ms?' after '+silence.value+' seconds of silence.':'.'));waiting=setTimeout(()=>{waiting=null;if(!active)return;video.currentTime=0;video.play().catch(()=>say('Press play to continue.'));},ms);});
-silence.addEventListener('input',()=>$(prefix==='core'?'coreSilenceValue':'journeySilenceValue').textContent=silence.value+' seconds');
-volume.addEventListener('input',()=>{video.volume=Number(volume.value)/100;$(prefix==='core'?'coreVolumeValue':'journeyVolumeValue').textContent=volume.value+'%';});
-full.addEventListener('click',()=>{if(document.fullscreenElement){document.exitFullscreen().catch(()=>{});}else if(video.requestFullscreen){video.requestFullscreen().catch(()=>say('Full Screen is unavailable.'));}else if(video.webkitEnterFullscreen){video.webkitEnterFullscreen();}});
-return {reset,video};
-}
-const core=player('core');
-function render(){
- const d=journeys[day-1];state.selectedDay=day;save();
- $('journeyDayLabel').textContent='Day '+day+' of 30 · '+d.sourceTitle;
- $('journeyDayTitle').textContent=d.title;$('journeyWords').textContent=d.affirmation;
- const meaningIndex=AFFIRMATION_POOL.findIndex(item=>item.sourceTitle===d.sourceTitle);
- const originalMeaning=document.querySelector('.core-meaning[data-meaning-index="'+meaningIndex+'"]');
- const meaningContainer=$('journeyMeaning');
- meaningContainer.replaceChildren();
- if(originalMeaning){
-  const copy=originalMeaning.cloneNode(true);
-  copy.open=false;
-  meaningContainer.appendChild(copy);
- }
- meaningContainer.hidden=!originalMeaning;
- $('journeyComplete').textContent=state.completed[day]?'Completed ✓ (click to undo)':'Mark today complete';
- $('journeyNext').disabled=day===30;
- const count=Object.keys(state.completed).length;
- $('journeyCount').textContent=count+' of 30 days complete';
- $('journeyProgress').style.width=(count/30*100)+'%';
- const grid=$('journeyDayGrid');grid.replaceChildren();
- journeys.forEach((x,i)=>{const button=document.createElement('button');button.type='button';button.className=state.completed[i+1]?'done':'';button.setAttribute('aria-current',String(day===i+1));const number=document.createElement('span');number.className='day-no';number.textContent=String(i+1);const title=document.createElement('span');title.textContent=x.title;button.append(number,title);button.onclick=()=>{day=i+1;render();};grid.append(button);});
+            <div class="stage-statement-layer" aria-live="polite">
+              <div id="statementHalo" class="statement-halo">
+                <p id="statementTitle" class="statement-title"></p>
+                <p id="statementLabelSelf" class="statement-sublabel" hidden>For Self</p>
+                <p id="statementBody" class="statement-body"></p>
+                <p id="statementLabelLoved" class="statement-sublabel" hidden>For Loved Ones</p>
+                <p id="statementBodyLoved" class="statement-body statement-body-loved" hidden></p>
+                <p id="statementHint" class="statement-hint">Press Begin Practice or click the stage to start</p>
+              </div>
+            </div>
+          </div>
 
-}
-function mode(name,replaceHash=true){const current=['core','self','custom'].includes(name)?name:'core';core.reset();['core','journey','self','custom'].forEach(key=>{$(key+'Section').hidden=current!==key;$(key+'Mode').setAttribute('aria-selected',String(current===key));});if(replaceHash){history.replaceState(null,'',location.pathname+'#'+current);}}
-$('journeyMode').addEventListener('click',()=>mode('journey'));
-$('coreMode').addEventListener('click',()=>mode('core'));
-$('selfMode').addEventListener('click',()=>mode('self'));
-$('customMode').addEventListener('click',()=>mode('custom'));
+          <div class="player-controls" aria-label="Player controls">
+            <div class="ctrl-group">
+              <button id="playToggle" class="btn-primary" type="button">Begin Practice</button>
+              <button id="stepPrev" class="step-btn" type="button" aria-label="Previous affirmation">‹</button>
+              <button id="stepNext" class="step-btn" type="button" aria-label="Next affirmation">›</button>
+            </div>
 
-$('journeyNext').addEventListener('click',()=>{if(day<30){day++;render();}});
-$('journeyComplete').addEventListener('click',()=>{if(state.completed[day])delete state.completed[day];else{const dt=new Date();state.completed[day]=dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');}save();render();});
-$('journeyReset').addEventListener('click',()=>{if(confirm('Reset your 30-day journey and completion progress?')){state={completed:{},reflections:{},selectedDay:1,sequence:sequenceDefault()};day=1;journeys.splice(0,30,...state.sequence.map((i,j)=>({day:j+1,...AFFIRMATION_POOL[i]})));render();}});
-$('journeyShuffle').addEventListener('click',()=>{if(confirm('Reshuffle your 30 days? Existing completion and reflection history will be reset.')){state={completed:{},reflections:{},selectedDay:1,sequence:shuffle()};day=1;journeys.splice(0,30,...state.sequence.map((i,j)=>({day:j+1,...AFFIRMATION_POOL[i]})));render();}});
-function syncPracticeHash(){if(['#personalize','#personalized-library','#custom-examples'].includes(location.hash)){location.replace('custom-affirmations.html');return;}mode(['#self','#self-affirmations','#within'].includes(location.hash)?'self':location.hash==='#custom'?'custom':'core',false);}
-window.addEventListener('hashchange',syncPracticeHash);
-render();syncPracticeHash();
-})();
-</script><script id="innerdivine-player-fullscreen">
-(function(){
-  document.querySelectorAll('.player-fullscreen').forEach(function(button){
-    button.addEventListener('click', function(){
-      const shell=document.getElementById(button.dataset.target);
-      if(!shell) return;
-      if(document.fullscreenElement===shell || document.webkitFullscreenElement===shell){
-        const leave=document.exitFullscreen || document.webkitExitFullscreen;
-        if(leave) Promise.resolve(leave.call(document)).catch(function(){});
-        return;
-      }
-      const enter=shell.requestFullscreen || shell.webkitRequestFullscreen;
-      if(enter){
-        try{Promise.resolve(enter.call(shell)).catch(function(){button.textContent='Full Screen unavailable';});}
-        catch(err){button.textContent='Full Screen unavailable';}
-      }else{
-        button.textContent='Full Screen unavailable';
-      }
-    });
-  });
-  function sync(){
-    const current=document.fullscreenElement || document.webkitFullscreenElement;
-    document.querySelectorAll('.player-fullscreen').forEach(function(button){
-      const selected=document.getElementById(button.dataset.target)===current;
-      button.textContent=selected?'✕':'⛶';
-      button.title=selected?'Exit full screen':'Full screen';
-      button.setAttribute('aria-pressed',String(selected));
-      button.setAttribute('aria-label',selected?'Exit full screen':'Open practice player in full screen');
-    });
-  }
-  document.addEventListener('fullscreenchange',sync);
-  document.addEventListener('webkitfullscreenchange',sync);
-})();
-</script><script id="affirmation-meaning-scroll-restore">
-/* Keep the same reading position on open, and return to the previous place on collapse.
-   Works with click, Enter, and Space because all activate the native summary element. */
-(function(){
-  'use strict';
-  const positions=new WeakMap();
-  const frame=window.requestAnimationFrame.bind(window);
-  const moveTo=function(y){
-    window.scrollTo({top:Math.max(0,y),behavior:'instant'});
-  };
-  document.addEventListener('click',function(event){
-    const target=event.target;
-    if(!(target instanceof Element))return;
-    const summary=target.closest('.core-meaning > summary');
-    if(!summary)return;
-    const details=summary.parentElement;
-    if(!details)return;
-    if(!details.open){
-      const firstTop=summary.getBoundingClientRect().top;
-      positions.set(details,window.scrollY);
-      frame(function(){frame(function(){
-        if(!details.open||!details.isConnected)return;
-        const shift=summary.getBoundingClientRect().top-firstTop;
-        if(Math.abs(shift)>2)moveTo(window.scrollY+shift);
-      });});
-    }else{
-      const beforeOpen=positions.get(details);
-      frame(function(){frame(function(){
-        if(details.open||!details.isConnected)return;
-        if(typeof beforeOpen==='number')moveTo(beforeOpen);
-        else summary.scrollIntoView({behavior:'instant',block:'start'});
-      });});
-    }
-  });
-})();
-</script><!-- Cloudflare Web Analytics: production hostname only -->
-<script>
-if (location.hostname === 'innerdivine.aatmikjoy.me') {
-  const beacon = document.createElement('script');
-  beacon.type = 'module';
-  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
-  beacon.setAttribute('data-cf-beacon', '{"token":"4c43155455e8410d8a816af2625a3bb9"}');
-  document.head.appendChild(beacon);
-}
-</script>
-<!-- End Cloudflare Web Analytics -->
-<script id="affirmation-reader-script">
-(function () {
-  'use strict';
-  const preferenceKey = 'innerDivineAffirmationViewV2';
-  const readers = [];
-  // Restore the earlier Inner Divine emphasis phrases, adjusted only to match the current titles and spelling.
-  const emphasis = {
-    "Divine Alignment": [
-      "divine grace",
-      "conscious awareness",
-      "highest spiritual purpose"
-    ],
-    "An Instrument of Love": [
-      "instrument of your love and grace",
-      "kind, caring, and loving souls"
-    ],
-    "A Channel of Grace": [
-      "your channel",
-      "your love and blessings"
-    ],
-    "Healthy Body, Loving Mind": [
-      "healthy resilient body",
-      "pure loving mind",
-      "we are all connected",
-      "divinity and serenity"
-    ],
-    "Pure Thoughts, Sweet Words, Selfless Deeds": [
-      "pure and loving",
-      "sweet, polite and respectful",
-      "selfless and noble"
-    ],
-    "Love, Dignity & Respect": [
-      "love, dignity, and respect"
-    ],
-    "Radiating Love & Blessings": [
-      "radiate love and blessings"
-    ],
-    "Connected to the Divine": [
-      "pure, loving, calm, peaceful, powerful soul",
-      "always connected to the divine"
-    ],
-    "Surrounded by Loving Souls": [
-      "kind, caring, and loving souls"
-    ],
-    "Inner Connection & Serenity": [
-      "connected with my inner self",
-      "serenity and divinity"
-    ],
-    "Healthy Relationships": [
-      "physically and mentally healthy",
-      "mutually loving and respectful"
-    ],
-    "Radiating Love": [
-      "radiate love and blessings"
-    ],
-    "Recognizing Virtues & Joy": [
-      "recognize the virtues",
-      "share with them",
-      "very joyful"
-    ],
-    "Joy Through Connection": [
-      "Connecting with people",
-      "learning something from each other",
-      "enhances my happiness"
-    ],
-    "Healthy Body, Creative Mind": [
-      "healthy resilient human body",
-      "constructive creative loving mind"
-    ],
-    "Restful Sleep": [
-      "restful, rejuvenating sleep",
-      "well rested, calm, and vibrant",
-      "magnificent creation"
-    ],
-    "I honor my journey.": [
-      "every experience, every struggle, every sacrifice, and every blessing",
-      "embrace my journey with gratitude",
-      "without judgment or regret"
-    ],
-    "I honor the divine within me.": [
-      "expression of universal consciousness",
-      "sacred presence within myself"
-    ],
-    "I honor the healer within me.": [
-      "healing and well-being of others",
-      "my own body, mind, and soul",
-      "compassion, nourishment, and care"
-    ],
-    "I honor my imperfections.": [
-      "permission to be human",
-      "continue learning",
-      "at peace with myself"
-    ],
-    "I honor my inner silence.": [
-      "sacred space within me",
-      "rest in that silence"
-    ],
-    "I honor my Dharma.": [
-      "opportunity to serve",
-      "sincerity and dedication",
-      "without becoming attached"
-    ],
-    "I honor my boundaries.": [
-      "compassionate without carrying everyone's burdens",
-      "without abandoning myself",
-      "rest, rejuvenate, and simply be"
-    ],
-    "I honor the wisdom of my soul.": [
-      "deeper intelligence that guides my journey",
-      "not everything needs to be controlled"
-    ],
-    "I honor my evolution.": [
-      "release the need",
-      "new dimensions of myself",
-      "openness, courage, and curiosity"
-    ],
-    "I honor my existence beyond my accomplishments.": [
-      "My worth is not determined",
-      "worthy simply because I exist"
-    ]
-  };
-  let view = 'cards';
-  try {
-    const saved = localStorage.getItem(preferenceKey);
-    if (saved === 'cards' || saved === 'panel') view = saved;
-  } catch (_) { /* Use the Cards view if preferences are unavailable. */ }
+            <div class="ctrl-group">
+              <div class="seg-switch" role="group" aria-label="Switch active affirmation collection">
+                <button type="button" data-switch-collection="core" aria-pressed="true">Core (1–7)</button>
+                <button type="button" data-switch-collection="custom" aria-pressed="false">Custom (8–17)</button>
+                <button type="button" data-switch-collection="self" aria-pressed="false">Self (1–10)</button>
+                <button type="button" data-switch-collection="personalized" aria-pressed="false">Personalized (1–7)</button>
+              </div>
+            </div>
 
-  function element(tag, className, text) {
-    const node = document.createElement(tag);
-    if (className) node.className = className;
-    if (text !== undefined) node.textContent = text;
-    return node;
-  }
+            <div class="ctrl-group">
+              <button id="barMute" class="nav-icon-btn square" type="button" aria-label="Mute or unmute Tanburi sound" aria-pressed="false"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  function renderWords(host, entry) {
-    const words = entry.body;
-    const lower = words.toLowerCase();
-    const ranges = (emphasis[entry.title] || []).map(phrase => {
-      const start = lower.indexOf(phrase.toLowerCase());
-      return { start, end: start + phrase.length };
-    }).filter(range => range.start >= 0).sort((a, b) => a.start - b.start);
-    host.replaceChildren();
-    let cursor = 0;
-    for (const range of ranges) {
-      if (range.start < cursor) continue;
-      host.append(document.createTextNode(words.slice(cursor, range.start)));
-      host.append(element('span', 'affirmation-reader-emphasis', words.slice(range.start, range.end)));
-      cursor = range.end;
-    }
-    host.append(document.createTextNode(words.slice(cursor)));
-  }
+    <section id="statements" class="section statements-section" aria-labelledby="statementsHeading">
+      <div class="section-head">
+        <div>
+          <p id="statementsEyebrow" class="page-kicker">Core 1–7</p>
+          <h2 id="statementsHeading">Core Affirmations</h2>
+        </div>
+        <div class="section-head-right">
+          <div class="seg-switch" role="group" aria-label="View Core, Custom, Self, or Personalized statements">
+            <button type="button" data-list-tab="core" aria-pressed="true">Core (1–7)</button>
+            <button type="button" data-list-tab="custom" aria-pressed="false">Custom (8–17)</button>
+            <button type="button" data-list-tab="self" aria-pressed="false">Self (1–10)</button>
+            <button type="button" data-list-tab="personalized" aria-pressed="false">Personalized (1–7)</button>
+          </div>
+          <button id="playAllListBtn" class="btn-primary" type="button">Play All 7</button>
+        </div>
+      </div>
 
-  function setView(next) {
-    if (next !== 'panel' && next !== 'cards') return;
-    view = next;
-    try { localStorage.setItem(preferenceKey, next); } catch (_) { /* Optional preference. */ }
-    readers.forEach(reader => reader.updateView());
-  }
+      <div id="statementsList" class="statements-list"></div>
+      <div id="sankalpaSlot" class="sankalpa-wrap" hidden></div>
+    </section>
+  </main>
 
-  document.querySelectorAll('[data-affirmation-library]').forEach(grid => {
-    const key = grid.dataset.affirmationLibrary;
-    const cards = Array.from(grid.children).filter(card => card.matches('article.card'));
-    const entries = cards.map(card => {
-      const title = card.querySelector('h3');
-      const body = card.querySelector('p');
-      return title && body ? { title: title.textContent.trim(), body: body.textContent.trim() } : null;
-    });
-    // Keep the original card collection visible if it cannot be read in full.
-    if (!entries.length || entries.some(entry => !entry)) return;
+  <footer class="footer">Inner Divine • Daily Practice</footer>
 
-    const toolbar = element('div', 'affirmation-view-toolbar');
-    toolbar.append(element('span', 'affirmation-view-count', entries.length + ' affirmations'));
-    const options = element('div', 'affirmation-view-options');
-    options.setAttribute('role', 'group');
-    options.setAttribute('aria-label', 'Affirmation view');
-    const panelButton = element('button', '', 'Panel');
-    const cardsButton = element('button', '', 'Cards');
-    panelButton.type = cardsButton.type = 'button';
-    panelButton.setAttribute('aria-controls', key + 'AffirmationPanel');
-    cardsButton.setAttribute('aria-controls', grid.id);
-    panelButton.addEventListener('click', () => setView('panel'));
-    cardsButton.addEventListener('click', () => setView('cards'));
-    options.append(panelButton, cardsButton);
-    toolbar.append(options);
+  <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="settingsDrawer" class="settings-drawer" role="dialog" aria-modal="true" aria-labelledby="settingsHeading" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 id="settingsHeading">Settings</h2>
+      <button id="closeSettings" class="nav-icon-btn square" type="button" aria-label="Close settings">✕</button>
+    </div>
+    <div id="settingsBody" class="drawer-body"></div>
+  </aside>
 
-    const reader = element('div', 'affirmation-reader');
-    reader.id = key + 'AffirmationPanel';
-    reader.setAttribute('role', 'region');
-    reader.setAttribute('aria-label', 'Affirmation reader');
-    const rail = element('div', 'affirmation-reader-rail');
-    rail.setAttribute('role', 'group');
-    rail.setAttribute('aria-label', 'Choose an affirmation');
-    const selector = element('label', 'affirmation-reader-select', 'Choose an affirmation');
-    const select = element('select');
-    select.setAttribute('aria-label', 'Choose an affirmation');
-    selector.append(select);
-    const detail = element('article', 'affirmation-reader-details');
-    detail.setAttribute('aria-live', 'polite');
-    detail.setAttribute('aria-atomic', 'true');
-    const title = element('h3');
-    const body = element('p');
-    detail.setAttribute('aria-labelledby', key + 'ReadingTitle');
-    title.id = key + 'ReadingTitle';
-    const om = element('div', 'affirmation-reader-om', 'ॐ');
-    om.setAttribute('aria-hidden', 'true');
-    detail.append(om, title, body);
-    reader.append(rail, selector, detail);
-
-    let index = 0;
-    const buttons = entries.map((entry, i) => {
-      const button = element('button', '', entry.title);
-      button.type = 'button';
-      button.addEventListener('click', () => choose(i));
-      rail.append(button);
-      const option = element('option', '', entry.title);
-      option.value = String(i);
-      select.append(option);
-      return button;
-    });
-
-    function choose(next) {
-      if (!Number.isInteger(next) || next < 0 || next >= entries.length) return;
-      index = next;
-      title.textContent = entries[index].title;
-      renderWords(body, entries[index]);
-      select.value = String(index);
-      buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
-    }
-
-    select.addEventListener('change', () => choose(Number(select.value)));
-    rail.addEventListener('keydown', event => {
-      const active = buttons.indexOf(document.activeElement);
-      if (active < 0) return;
-      let next = active;
-      if (event.key === 'ArrowDown') next = Math.min(buttons.length - 1, active + 1);
-      else if (event.key === 'ArrowUp') next = Math.max(0, active - 1);
-      else if (event.key === 'Home') next = 0;
-      else if (event.key === 'End') next = buttons.length - 1;
-      else return;
-      event.preventDefault();
-      choose(next);
-      buttons[next].focus();
-    });
-
-    function updateView() {
-      const isPanel = view === 'panel';
-      panelButton.setAttribute('aria-pressed', String(isPanel));
-      cardsButton.setAttribute('aria-pressed', String(!isPanel));
-      reader.hidden = !isPanel;
-      grid.hidden = isPanel;
-    }
-
-    grid.before(toolbar, reader);
-    readers.push({ updateView });
-    choose(0);
-    updateView();
-  });
-})();
-</script>
-</body></html>
+  <script src="app.js" defer></script>
+  <!-- Cloudflare Web Analytics ready: set cloudflare.beaconToken and cloudflare.customDomain/analyticsHostnames in data/site.json, then run tools/project.py -->
+</body>
+</html>

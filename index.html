@@ -1,102 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="classic-plum">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Inner Divine — a personal practice of affirmations, intention, meditation, and inner connection.">
-<title>Inner Divine | Home</title>
-<link rel="stylesheet" href="styles.css?v=20261201-unified">
-<link rel="stylesheet" href="innerdivine-theme.css?v=20261201b">
-<link rel="stylesheet" href="innerdivine-nav.css?v=20261202-font-restored">
-<style>
-/* Home page styled to match Connect: gentle hero, centered introduction,
-   ivory content panels, plum serif headings and restrained gold details. */
-.home-content{max-width:1180px;margin:0 auto}
-.home-content.home-preamble{max-width:1060px}
-.home-content>.intro{max-width:735px;margin:0 auto 24px;text-align:center;font:400 1.09rem/1.7 Georgia,"Times New Roman",serif;color:#756571}
-.home-panel{max-width:1100px;margin:0 auto;padding:30px clamp(22px,3vw,42px);border:1px solid #e5d5c7;border-radius:22px;background:#fffaf5;color:#533d50}
-.home-preamble .home-panel{max-width:980px}
-.home-eyebrow{margin:0 0 10px;color:#aa8237;font:600 .77rem/1.2 Georgia,"Times New Roman",serif;letter-spacing:.12em;text-transform:uppercase}
-.home-panel h2{margin:0 0 16px;color:#5d4056;font:italic 500 clamp(2rem,3.6vw,3rem)/1.2 Georgia,"Times New Roman",serif}
-.home-panel>p,.home-panel .home-option p{color:#6c5868;font:400 1rem/1.62 Georgia,"Times New Roman",serif}
-.home-panel .home-panel-intro{margin:0 0 20px}
-.home-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.home-option{display:flex;flex-direction:column;gap:8px;min-width:0;padding:clamp(18px,2vw,27px);border:1px solid #eadacd;border-radius:17px;background:#fffdf9}
-.home-option:nth-child(2){background:#fbf4f6}
-.home-option h3{margin:0;color:#62435d;font:italic 600 clamp(1.55rem,2vw,1.95rem)/1.25 Georgia,"Times New Roman",serif}
-.home-option .home-option-subtitle{margin:0;color:#a27b35;font:600 .91rem/1.4 Georgia,"Times New Roman",serif}
-.home-option p{margin:0 0 6px;flex:1}
-.home-option .home-link{display:inline-flex;align-items:center;align-self:flex-start;justify-content:center;margin-top:auto;padding:15px 20px;border:1px solid #bca0b0;border-radius:999px;color:#684a64;background:#fffaf5;text-decoration:none;font:600 1.14rem/1.3 Georgia,"Times New Roman",serif}
-.home-option .home-link:hover{background:#f5e9ee}
-.home-next-links{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:13px;margin:24px auto 0}
-.home-next-links a{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border:1px solid #c9a9b8;border-radius:999px;background:#fffaf5;color:#684a64;text-decoration:none;font:600 .96rem/1.2 Georgia,"Times New Roman",serif}
-.home-next-links a:hover{background:#f5e9ee}
-.home-preamble{padding-top:5px}
-.home-preamble .home-panel{background:rgba(255,250,245,.92)}
-.home-preamble .home-panel h2{margin-bottom:17px}
-.home-preamble .home-panel>p:not(.home-eyebrow){margin:0 0 15px;text-align:left;font:400 1.02rem/1.72 Georgia,"Times New Roman",serif;color:#6c5868}
-.home-preamble .home-panel>p:last-child{margin-bottom:0}
-@media(max-width:680px){
- .home-content>.intro{font-size:1rem}
- .home-panel{padding:22px 18px}
- .home-options{grid-template-columns:1fr;gap:12px}
- .home-option{padding:19px}
-}
-@media(min-width:681px) and (max-width:950px){.home-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}} 
-.home-option{min-height:0}.home-option p{font-size:1.06rem;line-height:1.6}.home-option .home-link{box-sizing:border-box;width:100%;font-size:1.12rem}.home-panel-intro{font-size:1.15rem!important}
-
-.home-personalize .home-panel{background:linear-gradient(115deg,#fffaf5,#fbf2f3)}
-.home-personalize h2{font-size:clamp(1.8rem,3vw,2.45rem)}
-.home-personalize .personalize-intro{font:400 1.1rem/1.6 Georgia,"Times New Roman",serif;color:#6c5868;max-width:780px;margin:0 0 18px}
-.home-personalize .personalize-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 22px}
-.home-personalize .personalize-step{padding:17px;border:1px solid #e6d7cb;background:#fffdf9;border-radius:15px;color:#60465b;font:400 1rem/1.5 Georgia,"Times New Roman",serif}
-.home-personalize .personalize-step strong{display:block;margin-bottom:6px;font-size:1.12rem;color:#5d4056}
-.home-personalize .personalize-link{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;border-radius:999px;background:#76536d;color:#fff;text-decoration:none;font:600 1.1rem/1.3 Georgia,"Times New Roman",serif}
-.home-personalize .personalize-link:hover{background:#5c3c56}
-@media(max-width:700px){.home-personalize .personalize-steps{grid-template-columns:1fr}.home-personalize .personalize-link{box-sizing:border-box;width:100%}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Inner Divine | Home</title>
+  <meta name="description" content="Inner Divine — a daily practice of gratitude affirmations, inner connection, and calm ambient sound.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="canonical" href="https://innerdivine.me/">
+  <link rel="stylesheet" href="theme.css">
+  <script id="inner-divine-data" type="application/json">{"appTitle":"Inner Divine","appSubtitle":"Connecting to My Higher Self","defaultTheme":"classic-plum","themes":[{"id":"classic-plum","label":"Classic Plum & Ivory","description":"Original warm ivory, deep plum, soft rose, and antique gold","isDefault":true}]}</script>
 </head>
-<body>
-<nav class="site-nav" aria-label="Main navigation">
-<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">❀</span><span><strong>INNER DIVINE</strong><small>Connecting to My Higher Self</small></span></a>
-<a href="index.html" class="active" aria-current="page">Home</a>
-<a href="affirmations.html#core">Daily Practice</a>
-<a href="custom-affirmations.html">Personalized Affirmations</a>
-<a href="about.html">About</a>
-<a href="connect.html">Connect</a>
-</nav>
-<header class="hero"><p class="eyebrow">Inner Divine</p><h1>Gratitude Affirmations</h1><p class="theme-line">A Practice of Inner Connection</p><p class="subtitle">A daily practice of gratitude, love, awareness, and connection</p></header>
-<main>
+<body data-page="home">
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">❀</span>
+      <span>
+        <strong>INNER DIVINE</strong>
+        <small>Connecting to My Higher Self</small>
+      </span>
+    </a>
+    <a href="index.html" class="active" aria-current="page">Home</a>
+    <a href="affirmations.html#core">Daily Practice</a>
+    <a href="about.html">About</a>
+    <a href="connect.html">Connect</a>
+  </nav>
 
-<section class="section home-content" aria-labelledby="home-choose-title">
-<div class="home-panel">
-<p class="home-eyebrow">Begin here</p>
-<h2 id="home-choose-title">Choose Your Practice</h2>
-<p class="home-panel-intro">One choice, one touch. Begin the practice that feels right for you today.</p>
-<div class="home-options">
-<article class="home-option"><h3>Core Affirmations</h3><p class="home-option-subtitle">Connecting with the Divine around us</p><p>Seven daily affirmations shared by Surinder Batra to honor divine grace, recognize the divinity in others, and express gratitude, love and respect through our actions.</p><a class="home-link" href="affirmations.html#core">Begin Practice →</a></article>
+  <header class="hero">
+    <p class="eyebrow">Inner Divine</p>
+    <h1>Gratitude Affirmations</h1>
+    <p class="theme-line">A Practice of Inner Connection</p>
+    <p class="subtitle">A daily practice of gratitude, love, awareness, and connection</p>
+  </header>
 
+  <main>
+    <section class="section home-content" aria-labelledby="home-choose-title">
+      <div class="home-panel">
+        <p class="home-eyebrow">Begin here</p>
+        <h2 id="home-choose-title">Choose Your Practice</h2>
+        <p class="home-panel-intro">One choice, one touch. Begin the practice that feels right for you today.</p>
+        <div class="home-options">
+          <article class="home-option">
+            <h3>Core Affirmations</h3>
+            <p class="home-option-subtitle">Connecting with the Divine around us</p>
+            <p>Seven daily voiced affirmations to honor divine grace, recognize the divinity in others, and express gratitude, love, and respect through our actions.</p>
+            <a class="home-link" href="affirmations.html#core">Begin Practice →</a>
+          </article>
 
-<article class="home-option"><h3>Custom Affirmations</h3><p class="home-option-subtitle">Nurturing everyday life</p><p>Affirmations shared by Surinder Batra to nurture loving relationships, inner peace, health and well-being. Choose what resonates with your present needs.</p><a class="home-link" href="affirmations.html#custom">Begin Practice →</a></article>
-<article class="home-option"><h3>Self-Affirmations</h3><p class="home-option-subtitle">Honoring myself and my soul</p><p>Explore Dr. Jayarajan's self-reflections and daily Sankalpa.</p><a class="home-link" href="affirmations.html#self">Begin Practice →</a></article>
-<article class="home-option"><h3>Personalized Affirmations</h3><p class="home-option-subtitle">For yourself and loved ones</p><p>Affirmations for health, loving relationships, studies, happiness and everyday well-being.</p><a class="home-link" href="custom-affirmations.html">Explore Affirmations →</a></article>
-</div></div>
-</section>
+          <article class="home-option">
+            <h3>Custom Affirmations</h3>
+            <p class="home-option-subtitle">Nurturing everyday life</p>
+            <p>Ten daily affirmations with calm Tanburi ambience to nurture loving relationships, inner serenity, health, and restful sleep. Choose what resonates with your present needs.</p>
+            <a class="home-link" href="affirmations.html#custom">Begin Practice →</a>
+          </article>
 
-<div class="home-next-links"><a href="about.html">About Inner Divine</a><a href="connect.html">Connect with Surinder Batra</a></div>
-</main>
-<footer class="footer">Inner Divine • Welcome
-</footer>
-<!-- Cloudflare Web Analytics: production hostname only -->
-<script>
-if (location.hostname === 'innerdivine.aatmikjoy.me') {
-  const beacon = document.createElement('script');
-  beacon.type = 'module';
-  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
-  beacon.setAttribute('data-cf-beacon', '{"token":"4c43155455e8410d8a816af2625a3bb9"}');
-  document.head.appendChild(beacon);
-}
-</script>
-<!-- End Cloudflare Web Analytics -->
+          <article class="home-option">
+            <h3>Self-Affirmations</h3>
+            <p class="home-option-subtitle">Honoring myself and my soul</p>
+            <p>Ten self-reflections and a daily Sankalpa shared by Dr. Jayarajan to honor your journey, inner silence, dharma, and the divine healer within.</p>
+            <a class="home-link" href="affirmations.html#self">Begin Practice →</a>
+          </article>
+
+          <article class="home-option">
+            <h3>Personalized Affirmations</h3>
+            <p class="home-option-subtitle">For yourself and your loved ones</p>
+            <p>Seven personalized affirmations for studies, health, healing, loving relationships, and joy—for yourself and your loved ones.</p>
+            <a class="home-link" href="affirmations.html#personalized">Begin Practice →</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="home-next-links">
+        <a href="about.html">About Inner Divine</a>
+        <a href="connect.html">Connect</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Inner Divine • Welcome</footer>
+
+  <script src="app.js" defer></script>
+  <!-- Cloudflare Web Analytics ready: set cloudflare.beaconToken and cloudflare.customDomain/analyticsHostnames in data/site.json, then run tools/project.py -->
 </body>
 </html>
